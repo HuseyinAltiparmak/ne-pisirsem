@@ -1,0 +1,74 @@
+{% extends "recipes/base.html" %}
+{% load static %}
+{% block title %}{{ recipe.title }} · Ne Pişirsem?{% endblock %}
+{% block content %}
+<div class="detail-nav">
+  <a class="back" href="{% url 'recipes:home' %}#tarifler" id="back"><svg class="icon"><use href="#ic-back"/></svg>Geri dön</a>
+  <div class="detail-buttons">
+    <div id="favori" data-social-panel>
+      <div data-social-content>{% include "social/favorite.html" %}</div>
+      <span class="social-notice" role="status"></span>
+    </div>
+    {% if user == recipe.author %}
+      <a class="thin-btn" href="{% url 'recipes:edit' recipe.pk %}">Düzenle</a>
+      <a class="thin-btn remove-link" href="{% url 'recipes:remove' recipe.pk %}">Sil</a>
+    {% endif %}
+    <button class="thin-btn" id="print"><svg class="icon"><use href="#ic-print"/></svg>Yazdır</button>
+  </div>
+</div>
+<article>
+  <div class="overview">
+    <img class="main-photo" src="{{ recipe.cover }}" alt="{{ recipe.title }}" fetchpriority="high">
+    <div class="brief">
+      <a class="eyebrow" href="{% url 'recipes:home' %}?kategori={{ recipe.category.name|urlencode }}#tarifler">{{ recipe.category.name }}</a>
+      <h1>{{ recipe.title }}</h1>
+      <div class="author-name">{% if recipe.author.username == "nepisirsem_editor" %}Ne Pişirsem? Mutfağı{% else %}@{{ recipe.author.username }}{% endif %} · {{ recipe.created_at|date:"j F Y" }}</div>
+      {% if recipe.summary %}<p>{{ recipe.summary }}</p>{% endif %}
+      <div class="facts">
+        <div><svg class="icon"><use href="#ic-time"/></svg><span>Toplam süre</span><strong>{{ recipe.total_minutes }} dk</strong></div>
+        <div><svg class="icon"><use href="#ic-users"/></svg><span>Porsiyon</span><strong id="servings-fact">{{ portion.count }} kişilik</strong></div>
+        <div><svg class="icon"><use href="#ic-skill"/></svg><span>Zorluk</span><strong>{{ recipe.get_difficulty_display }}</strong></div>
+      </div>
+      <div class="time-pair">Hazırlık {{ recipe.prep_minutes }} dk <i>·</i> {% if recipe.cook_minutes %}Pişirme {{ recipe.cook_minutes }} dk{% else %}Pişirme yok{% endif %}</div>
+      {% if recipe.cost_per_serving != None %}<div class="time-pair">Tahmini porsiyon maliyeti <b>{{ recipe.cost_per_serving|floatformat:"-2" }} ₺</b></div>{% endif %}
+      {% if recipe.archive_tag %}
+        <a class="archive-source" href="{% static 'arsiv-kaynaklari.html' %}#g{{ recipe.archive_tag }}">Temsili fotoğraf ve kaynak bilgisi ↗</a>
+      {% endif %}
+      <div class="discussion-links">
+        <a href="#tuyolar">{% include "social/icon.html" with icon="tip" %}<span data-count="tuyolar">{{ tips|length }}</span> tüyo</a>
+        <a href="#yorumlar">{% include "social/icon.html" with icon="comment" %}<span data-count="yorumlar">{{ comments|length }}</span> yorum</a>
+      </div>
+    </div>
+  </div>
+  <div class="instructions">
+    <div>
+      <section class="ingredients">
+        <h2 id="malzemeler">Malzemeler</h2>
+        {% include "recipes/portions.html" %}
+        {% for line in lines %}
+          <label class="ingredient" data-ingredient="{{ line.pk }}"><input type="checkbox"><span>{{ line.ingredient.name }}{% if line.optional %}<small>İsteğe bağlı</small>{% endif %}</span><b><span data-measure="{{ line.pk }}">{{ line.display_amount }}</span><small data-original="{{ line.pk }}" {% if not line.unchanged %}hidden{% endif %}>Özgün ölçü</small></b></label>
+        {% empty %}<p>Malzeme bilgisi eklenmemiş.</p>{% endfor %}
+      </section>
+      <section class="tools">
+        <h3>Araç gereç</h3>
+        <div><span>{% if recipe.burners_required %}{{ recipe.burners_required }} göz ocak{% else %}Ocak gerekmiyor{% endif %}</span>
+        {% for item in recipe.equipment.all %}<span>{{ item.name }}</span>{% endfor %}</div>
+      </section>
+    </div>
+    <section class="steps">
+      <div class="method-head">
+        <h2>Nasıl yapılır?</h2>
+        {% if recipe.steps.all %}
+          <button type="button" class="primary" id="cook-open" hidden>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l12 8-12 8z" fill="currentColor"/></svg>Pişirmeye başla
+          </button>
+        {% endif %}
+      </div>
+      <ol>{% for step in recipe.steps.all %}<li><span>{{ step.number }}</span><p>{{ step.description }}</p></li>{% endfor %}</ol>
+    </section>
+  </div>
+</article>
+{% if recipe.steps.all %}{% include "recipes/cooking.html" %}{% endif %}
+{% include "social/discussion.html" %}
+{% if related %}<section class="related"><h2>Benzer tarifler</h2><div class="cards">{% for recipe in related %}{% include "recipes/card.html" %}{% endfor %}</div></section>{% endif %}
+{% endblock %}

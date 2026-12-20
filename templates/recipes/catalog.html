@@ -1,0 +1,90 @@
+{% extends "recipes/base.html" %}
+{% load static %}
+{% block title %}{% if page == "students" %}Öğrenci İşi{% else %}Bugün ne pişirsem?{% endif %} · Ne Pişirsem?{% endblock %}
+{% block content %}
+  <section class="hero {% if page == 'students' %}student-hero{% endif %}" aria-labelledby="hero-title">
+    {% if featured %}<img class="hero-image" src="{{ featured.cover }}" alt="" fetchpriority="high">{% endif %}
+    <div class="hero-copy">
+      {% if page == "students" %}
+        <h1 id="hero-title">Öğrenci <em>işi</em></h1>
+        <p>Az malzemeyle, bütçene uygun tarifler.</p>
+      {% else %}
+        <h1 id="hero-title">Bugün ne<br><em>pişirsem?</em><svg class="rays" viewBox="0 0 40 42" fill="none"><path d="m4 17 6-13m4 20 15-12M20 34l16-1" stroke="currentColor" stroke-linecap="round" stroke-width="4.6"/></svg></h1>
+      {% endif %}
+      <form role="search" id="arama" class="search" action="#tarifler">
+        <svg class="icon"><use href="#ic-search"/></svg>
+        <input type="search" name="q" id="query" maxlength="90" aria-label="Tarif veya malzeme ara" placeholder="Tarif veya malzeme ara…" autocomplete="off">
+        <button class="primary" type="submit">Ara</button>
+      </form>
+    </div>
+    {% if featured %}
+      <a class="highlight" href="{% url 'recipes:detail' featured.pk %}">
+        <span><small>{% if page == "students" %}Pratik kahvaltı{% else %}Günün tarifi{% endif %}</small><strong>{{ featured.title }}</strong></span>
+        <svg class="icon"><use href="#ic-expand"/></svg>
+      </a>
+    {% endif %}
+  </section>
+  <section id="tarifler" aria-label="Tarifler">
+    <div class="categories" role="group" aria-label="Kategori seç">
+      <button type="button" data-category="" aria-pressed="true"><svg class="icon"><use href="#ic-grid"/></svg>Tümü</button>
+      {% for name, icon in categories %}
+        <button type="button" data-category="{{ name }}" aria-pressed="false"><svg class="icon"><use href="#ic-{{ icon }}"/></svg>{{ name }}</button>
+      {% endfor %}
+    </div>
+    <div class="heading">
+      <div class="heading-title">
+        <h2 id="results-title">{% if page == "students" %}Ekonomik tarifler{% else %}Tarifleri keşfet{% endif %}</h2>
+        <span id="counter" class="count" aria-live="polite">{{ catalog_count }} tarif</span>
+      </div>
+      <div class="controls">
+        <button class="thin-btn" id="show-filters" type="button"><svg class="icon"><use href="#ic-filters"/></svg>Filtrele<span class="filter-count" hidden></span></button>
+        <label class="select-wrap">
+          <select id="sort" aria-label="Tarifleri sırala">
+            <option value="">Önerilen</option>
+            <option value="hizli">En hızlı</option>
+            <option value="ucuz">En ucuz</option>
+            <option value="isim">A'dan Z'ye</option>
+          </select>
+          <svg class="icon"><use href="#ic-down"/></svg>
+        </label>
+      </div>
+    </div>
+    <div class="tags" id="tags" hidden></div>
+    <div class="cards" id="results">
+      {% for recipe in recipes %}{% include "recipes/card.html" with searchable=True %}{% endfor %}
+    </div>
+    {% if catalog_index %}{{ catalog_index|json_script:"catalog-index" }}{% endif %}
+    <div id="empty" class="empty" {% if recipes %}hidden{% endif %}>
+      <svg class="icon"><use href="#ic-search"/></svg>
+      <h3>Uygun tarif bulunamadı</h3>
+      <p>Başka bir malzeme dene veya filtreleri temizle.</p>
+      <button type="button" class="primary" id="reset">Tüm tariflere dön</button>
+    </div>
+    <button id="more" class="thin-btn" type="button" hidden>Daha fazla tarif göster<svg class="icon"><use href="#ic-down"/></svg></button>
+  </section>
+  <dialog id="filters" aria-labelledby="filter-title">
+    <form id="filter-form">
+      <div class="dialog-head"><h2 id="filter-title">Filtrele</h2><button type="button" id="close-filter" aria-label="Kapat"><svg class="icon"><use href="#ic-cross"/></svg></button></div>
+      <label class="form-label">Toplam süre
+        <select name="sure"><option value="">Süre sınırı yok</option><option value="10">En fazla 10 dk</option><option value="20">En fazla 20 dk</option><option value="30">En fazla 30 dk</option><option value="45">En fazla 45 dk</option></select>
+      </label>
+      <div class="budget-field">
+        <label for="budget">Porsiyon başına en fazla</label>
+        <div class="budget-input"><input id="budget" name="butce" type="text" inputmode="decimal" autocomplete="off" maxlength="9" placeholder="Sınır yok" aria-describedby="budget-hint"><b>₺</b></div>
+        <div class="budget-presets">
+          <button type="button" data-budget="15">15 ₺</button>
+          <button type="button" data-budget="20">20 ₺</button>
+          <button type="button" data-budget="25">25 ₺</button>
+          <button type="button" data-budget="">Sınır yok</button>
+        </div>
+        <small id="budget-hint">Bütçe seçilirse maliyeti bilinmeyen tarifler gizlenir.</small>
+      </div>
+      <label class="form-label">Zorluk
+        <select name="zorluk"><option value="">Tüm seviyeler</option><option value="easy">Kolay</option><option value="medium">Orta</option><option value="hard">Zor</option></select>
+      </label>
+      <label class="check"><input type="checkbox" name="ocaksiz" value="1">Ocak gerektirmeyenler</label>
+      {% if page != 'students' %}<label class="check"><input type="checkbox" name="ogrenci" value="1">Öğrenci işi tarifler</label>{% endif %}
+      <div class="dialog-foot"><button id="clear-filter" type="button" class="link">Temizle</button><button class="primary" type="submit">Filtreleri uygula</button></div>
+    </form>
+  </dialog>
+{% endblock %}

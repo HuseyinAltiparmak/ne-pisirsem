@@ -1,0 +1,54 @@
+<dialog id="cooking" aria-labelledby="cooking-name">
+  <div class="cook-body">
+    <header class="cook-head">
+      <img src="{{ recipe.cover }}" alt="" width="62" height="62">
+      <div>
+        <h2 id="cooking-name">{{ recipe.title }}</h2>
+        <span><b data-cook-count>{{ portion.count }}</b> kişilik · {{ recipe.total_minutes }} dk</span>
+      </div>
+      <button type="button" id="cook-close" aria-label="Pişirme modunu kapat" autofocus><svg class="icon"><use href="#ic-cross"/></svg></button>
+    </header>
+    <div class="step-status">
+      <span id="cook-index"></span>
+      <progress id="cook-progress" max="{{ recipe.steps.all|length }}" value="1" aria-label="Adımlarda ilerleme"></progress>
+    </div>
+    <p class="cook-instruction" aria-live="polite"></p>
+    <div class="cook-nav">
+      <button type="button" class="thin-btn" id="cook-prev"><svg class="icon"><use href="#ic-back"/></svg>Önceki</button>
+      <button type="button" class="primary" id="cook-next"><span>Sonraki adım</span><svg class="icon"><use href="#ic-arrow"/></svg></button>
+    </div>
+    <section class="timer" data-state="idle" aria-labelledby="timer-title">
+      <div class="timer-head">
+        <h3 id="timer-title"><svg class="icon"><use href="#ic-time"/></svg>Zamanlayıcı</h3>
+        <div class="timer-hints"></div>
+      </div>
+      <div class="timer-main">
+        <div class="timer-edit">
+          <label><input id="timer-minutes" aria-label="Dakika" type="number" min="0" max="999" step="1" inputmode="numeric" value="5">dk</label>
+          <label><input id="timer-seconds" aria-label="Saniye" type="number" min="0" max="59" step="1" inputmode="numeric" value="0">sn</label>
+        </div>
+        <span class="timer-clock" role="timer" hidden>05:00</span>
+        <div class="timer-buttons">
+          <button id="timer-toggle" type="button">Başlat</button>
+          <button id="timer-clear" type="button">Sıfırla</button>
+        </div>
+      </div>
+      <p class="timer-info" role="status"></p>
+      <p class="timer-help">Sayaç bu pencereden çıkınca da çalışır. Sekmeyi açık tut ve sayfayı yenileme.</p>
+    </section>
+    <details class="cook-list">
+      <summary>Malzemeler <span>· <span data-cook-count>{{ portion.count }}</span> kişilik</span><svg class="icon"><use href="#ic-down"/></svg></summary>
+      {% for line in lines %}
+        <label class="cook-food">
+          <input type="checkbox" data-sync="{{ line.pk }}">
+          <span>{{ line.ingredient.name }}{% if line.optional %} <small>(İsteğe bağlı)</small>{% endif %}</span>
+          <b><span data-measure="{{ line.pk }}">{{ line.display_amount }}</span><small data-original="{{ line.pk }}" {% if not line.unchanged %}hidden{% endif %}>Özgün ölçü</small></b>
+        </label>
+      {% endfor %}
+    </details>
+  </div>
+</dialog>
+<button type="button" class="mini-timer" id="timer-mini" hidden>
+  <svg class="icon" aria-hidden="true"><use href="#ic-time"/></svg><span></span>
+  <svg class="icon" aria-hidden="true"><use href="#ic-expand"/></svg>
+</button>

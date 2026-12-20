@@ -1,0 +1,59 @@
+{% load static %}
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fffdf9">
+  <title>{% block title %}Ne Pişirsem? — Tarifleri keşfet{% endblock %}</title>
+  <link rel="icon" href="{% static 'images/logo.svg' %}" type="image/svg+xml">
+  <link rel="stylesheet" href="{% static 'css/mutfak.css' %}">
+  <link rel="stylesheet" href="{% static 'css/hesap.css' %}">
+  <link rel="stylesheet" href="{% static 'css/tarif.css' %}">
+  <link rel="stylesheet" href="{% static 'css/oneriler.css' %}">
+  {% if page == "detail" or page == "profile" %}<link rel="stylesheet" href="{% static 'css/sosyal.css' %}">{% endif %}
+  <link rel="stylesheet" href="{% static 'css/planlama.css' %}">
+  <link rel="stylesheet" href="{% static 'css/arsiv.css' %}">
+  <script src="{% static 'js/mutfak.js' %}?v=10" defer></script>
+  {% if page == "detail" %}<script src="{% static 'js/porsiyon.js' %}" defer></script>
+  <script src="{% static 'js/pisirme.js' %}" defer></script>{% endif %}
+  {% if page == "menus" %}<script src="{% static 'js/alisveris.js' %}" defer></script>{% endif %}
+  {% if page == "detail" %}<script src="{% static 'js/sosyal.js' %}" defer></script>{% endif %}
+</head>
+<body data-page="{{ page }}">
+  {% include "recipes/icons.html" %}
+  <a class="skip" href="#icerik">İçeriğe geç</a>
+  <header class="site-header">
+    <div class="wrap navbar">
+      <a class="brand" href="{% url 'recipes:home' %}"><img src="{% static 'images/logo.svg' %}" width="40" height="40" alt=""><span>Ne Pişirsem<b>?</b></span></a>
+      <nav class="main-nav" id="nav" aria-label="Ana menü">
+        <a href="{% url 'recipes:home' %}" {% if page == "home" %}aria-current="page"{% endif %}>Keşfet</a>
+        <a href="{% url 'recipes:home' %}#tarifler" {% if page == "detail" %}aria-current="page"{% endif %}>Tarifler</a>
+        <a href="{% url 'recipes:recommendations:kitchen' %}" class="nav-kitchen" title="Elimdekilerle ne pişer?" {% if page == "kitchen" %}aria-current="page"{% endif %}>Ne pişer?</a>
+        <a href="{% url 'recipes:students' %}" {% if page == "students" %}aria-current="page"{% endif %}>Öğrenci İşi</a>
+        <a href="{% url 'recipes:menus' %}" {% if page == "menus" %}aria-current="page"{% endif %}>Menüler</a>
+        <a class="nav-share" href="{% url 'recipes:create' %}" {% if page == 'new-recipe' %}aria-current="page"{% endif %}>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M4 12h16"/></svg>Tarif paylaş
+        </a>
+        {% if user.is_authenticated %}
+          <a class="mobile-account" href="{% url 'accounts:profile' %}">Profilim</a>
+        {% else %}
+          <a class="mobile-account" href="{% url 'accounts:login' %}">Giriş yap</a>
+          <a class="mobile-account" href="{% url 'accounts:register' %}">Üye ol</a>
+        {% endif %}
+      </nav>
+      <div class="nav-buttons">
+        <a class="random" href="{% url 'recipes:surprise' %}{% if recipe %}?haric={{ recipe.pk }}{% endif %}" aria-label="Sürpriz tarif">
+          <svg class="icon"><use href="#ic-shuffle"/></svg><span>Sürpriz tarif</span>
+        </a>
+        {% include "accounts/nav.html" %}
+        <button type="button" class="burger" aria-label="Menüyü aç" aria-expanded="false" aria-controls="nav"><svg class="icon"><use href="#ic-burger"/></svg></button>
+      </div>
+    </div>
+  </header>
+  <main id="icerik" class="wrap">{% include "accounts/messages.html" %}{% block content %}{% endblock %}</main>
+  <footer><div class="wrap footer-in">
+    <span>Ne Pişirsem?</span><a href="{% static 'kaynaklar.html' %}">Fotoğraf kaynakları</a><a href="#icerik">Yukarı dön <svg class="icon"><use href="#ic-up"/></svg></a>
+  </div></footer>
+</body>
+</html>

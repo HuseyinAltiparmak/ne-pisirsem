@@ -1,0 +1,2766 @@
+[
+  {
+    "title": "Menemen",
+    "category": "Kahvaltılık",
+    "summary": "Biber ve domatesi aynı tavada yumuşatıp yumurtayla birleştiren klasik kahvaltı.",
+    "prep_minutes": 5,
+    "cook_minutes": 12,
+    "servings": 2,
+    "difficulty": "easy",
+    "cost_per_serving": "29.00",
+    "is_student": true,
+    "burners_required": 1,
+    "equipment": [
+      "Tava"
+    ],
+    "ingredients": [
+      {
+        "name": "Yumurta",
+        "amount": "3 adet",
+        "optional": false
+      },
+      {
+        "name": "Domates",
+        "amount": "2 adet",
+        "optional": false
+      },
+      {
+        "name": "Yeşil biber",
+        "amount": "2 adet",
+        "optional": false
+      },
+      {
+        "name": "Zeytinyağı",
+        "amount": "1 yemek kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Tuz",
+        "amount": "1 tutam",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Biberleri ince halkalar halinde kes, domatesleri küçük küçük doğra.",
+      "Yağı tavaya al. Biberleri 3 dakika çevir, domatesleri ekleyip suyunun bir kısmını çekene kadar pişir.",
+      "Yumurtaları bir kasede çırpıp tavaya dök. İstersen tuz ekle ve yumurtalar tamamen pişene kadar karıştır."
+    ]
+  },
+  {
+    "title": "Patatesli yumurta",
+    "category": "Kahvaltılık",
+    "summary": "Küçük küpler halinde doğranmış patatesle tek tavada doyurucu bir kahvaltı.",
+    "prep_minutes": 5,
+    "cook_minutes": 15,
+    "servings": 2,
+    "difficulty": "easy",
+    "cost_per_serving": "23.00",
+    "is_student": true,
+    "burners_required": 1,
+    "equipment": [
+      "Tava"
+    ],
+    "ingredients": [
+      {
+        "name": "Patates",
+        "amount": "1 büyük boy",
+        "optional": false
+      },
+      {
+        "name": "Yumurta",
+        "amount": "2 adet",
+        "optional": false
+      },
+      {
+        "name": "Sıvı yağ",
+        "amount": "1 yemek kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Tuz",
+        "amount": "1 tutam",
+        "optional": true
+      },
+      {
+        "name": "Pul biber",
+        "amount": "1 tutam",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Patatesi soyup yaklaşık 1 cm boyunda küplere kes ve kurula.",
+      "Yağı tavada ısıt. Patatesleri kapağı kapalı olarak ara sıra çevirerek yumuşat.",
+      "Yumurtaları çırpıp patateslerin üzerine dök. Tamamen pişir ve dilersen tuzla pul biber serp."
+    ]
+  },
+  {
+    "title": "Kaşarlı tost",
+    "category": "Kahvaltılık",
+    "summary": "İki dilim ekmek arasındaki erimiş kaşarı sıcak servis et.",
+    "prep_minutes": 2,
+    "cook_minutes": 5,
+    "servings": 1,
+    "difficulty": "easy",
+    "cost_per_serving": "26.00",
+    "is_student": true,
+    "burners_required": 0,
+    "equipment": [
+      "Tost makinesi"
+    ],
+    "ingredients": [
+      {
+        "name": "Ekmek",
+        "amount": "2 dilim",
+        "optional": false
+      },
+      {
+        "name": "Kaşar peyniri",
+        "amount": "2 dilim",
+        "optional": false
+      },
+      {
+        "name": "Tereyağı",
+        "amount": "1 çay kaşığı",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Tost makinesini ısıt ve kaşarı ekmeğin kenarlarından taşmayacak şekilde yerleştir.",
+      "İkinci dilimi üzerine kapat. İstersen dışına ince bir kat tereyağı sür.",
+      "Peynir eriyip ekmek kızarana kadar bastırarak pişir ve çapraz kes."
+    ]
+  },
+  {
+    "title": "Beyaz peynirli omlet",
+    "category": "Kahvaltılık",
+    "summary": "İçi ufalanmış peynirle dolu, iki yumurtalı omlet.",
+    "prep_minutes": 3,
+    "cook_minutes": 5,
+    "servings": 1,
+    "difficulty": "easy",
+    "cost_per_serving": "31.00",
+    "is_student": true,
+    "burners_required": 1,
+    "equipment": [
+      "Tava"
+    ],
+    "ingredients": [
+      {
+        "name": "Yumurta",
+        "amount": "2 adet",
+        "optional": false
+      },
+      {
+        "name": "Beyaz peynir",
+        "amount": "40 g",
+        "optional": false
+      },
+      {
+        "name": "Zeytinyağı",
+        "amount": "1 tatlı kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Maydanoz",
+        "amount": "3 dal",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Peyniri ufala, kullanacaksan maydanozu ince kıyıp peynire kat.",
+      "Yumurtaları çırp. Yağı tavada ısıtıp yumurtaları ince bir tabaka halinde yay.",
+      "Üst yüzey katılaşmaya başlayınca peyniri bir yarıya koy. Diğer yarıyı kapatıp yumurta tamamen pişene kadar bekle."
+    ]
+  },
+  {
+    "title": "Muzlu yulaf kasesi",
+    "category": "Kahvaltılık",
+    "summary": "Olgun muzun tatlandırdığı, ocak gerektirmeyen yoğurtlu yulaf.",
+    "prep_minutes": 8,
+    "cook_minutes": 0,
+    "servings": 1,
+    "difficulty": "easy",
+    "cost_per_serving": "28.00",
+    "is_student": true,
+    "burners_required": 0,
+    "equipment": [],
+    "ingredients": [
+      {
+        "name": "Yoğurt",
+        "amount": "5 yemek kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Yulaf ezmesi",
+        "amount": "4 yemek kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Muz",
+        "amount": "1 adet",
+        "optional": false
+      },
+      {
+        "name": "Tarçın",
+        "amount": "1 tutam",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Muzun yarısını kasede çatalla ez, kalanını dilimle.",
+      "Ezilmiş muza yoğurt ve yulafı kat. Yulafın yumuşaması için 5 dakika bekle.",
+      "Muz dilimlerini üzerine diz ve istersen tarçın serp."
+    ]
+  },
+  {
+    "title": "Domatesli peynirli ekmek",
+    "category": "Kahvaltılık",
+    "summary": "Peynir ve domatesle hazırlanan açık sandviç.",
+    "prep_minutes": 5,
+    "cook_minutes": 0,
+    "servings": 1,
+    "difficulty": "easy",
+    "cost_per_serving": "21.00",
+    "is_student": true,
+    "burners_required": 0,
+    "equipment": [],
+    "ingredients": [
+      {
+        "name": "Ekmek",
+        "amount": "2 dilim",
+        "optional": false
+      },
+      {
+        "name": "Beyaz peynir",
+        "amount": "50 g",
+        "optional": false
+      },
+      {
+        "name": "Domates",
+        "amount": "1 adet",
+        "optional": false
+      },
+      {
+        "name": "Kekik",
+        "amount": "1 tutam",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Domatesi ince dilimle ve fazla suyunu süzdür.",
+      "Beyaz peyniri çatalla ezip iki ekmek dilimine paylaştır.",
+      "Domatesleri üzerine diz. İstersen kekik serp ve ekmek yumuşamadan servis et."
+    ]
+  },
+  {
+    "title": "Tavada peynirli gözleme",
+    "category": "Kahvaltılık",
+    "summary": "Hazır yufkayla tavada çıtır dışlı, yumuşak içli gözleme.",
+    "prep_minutes": 6,
+    "cook_minutes": 8,
+    "servings": 2,
+    "difficulty": "easy",
+    "cost_per_serving": "32.00",
+    "is_student": true,
+    "burners_required": 1,
+    "equipment": [
+      "Tava"
+    ],
+    "ingredients": [
+      {
+        "name": "Yufka",
+        "amount": "1 adet",
+        "optional": false
+      },
+      {
+        "name": "Beyaz peynir",
+        "amount": "100 g",
+        "optional": false
+      },
+      {
+        "name": "Maydanoz",
+        "amount": "5 dal",
+        "optional": false
+      },
+      {
+        "name": "Sıvı yağ",
+        "amount": "1 yemek kaşığı",
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Maydanozu kıyıp ufalanmış peynirle karıştır. Yufkayı ikiye böl.",
+      "Her parçanın ortasına harç koyup kenarlarını içe katlayarak iki kapalı zarf yap.",
+      "Tavayı hafifçe yağla. Gözlemeleri sırayla iki yüzü de kızarana kadar pişir."
+    ]
+  },
+  {
+    "title": "Kırmızı mercimek çorbası",
+    "category": "Çorba",
+    "summary": "Havuç ve soğanla kıvam kazanan pürüzsüz mercimek çorbası.",
+    "prep_minutes": 7,
+    "cook_minutes": 28,
+    "servings": 4,
+    "difficulty": "easy",
+    "cost_per_serving": "19.00",
+    "is_student": false,
+    "burners_required": 1,
+    "equipment": [
+      "Tencere",
+      "Blender"
+    ],
+    "ingredients": [
+      {
+        "name": "Kırmızı mercimek",
+        "amount": "1 su bardağı",
+        "optional": false
+      },
+      {
+        "name": "Havuç",
+        "amount": "1 adet",
+        "optional": false
+      },
+      {
+        "name": "Soğan",
+        "amount": "1 adet",
+        "optional": false
+      },
+      {
+        "name": "Zeytinyağı",
+        "amount": "1 yemek kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Su",
+        "amount": "5 su bardağı",
+        "optional": false
+      },
+      {
+        "name": "Tuz",
+        "amount": "1 çay kaşığı",
+        "optional": true
+      },
+      {
+        "name": "Kimyon",
+        "amount": "yarım çay kaşığı",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Mercimeği birkaç su yıka. Soğan ve havucu küçük doğra.",
+      "Sebzeleri yağda 3 dakika çevir. Mercimeği ve suyu ekleyip kaynat.",
+      "Mercimek dağılana kadar kısık ateşte yaklaşık 25 dakika pişir.",
+      "Ocağı kapat. Biraz ılınınca el blenderıyla pürüzsüzleştir ve istersen tuzla kimyon ekle."
+    ]
+  },
+  {
+    "title": "Domatesli şehriye çorbası",
+    "category": "Çorba",
+    "summary": "Taze domatesli, tel şehriyeli pratik bir başlangıç.",
+    "prep_minutes": 5,
+    "cook_minutes": 14,
+    "servings": 3,
+    "difficulty": "easy",
+    "cost_per_serving": "15.00",
+    "is_student": true,
+    "burners_required": 1,
+    "equipment": [
+      "Tencere",
+      "Rende"
+    ],
+    "ingredients": [
+      {
+        "name": "Domates",
+        "amount": "2 adet",
+        "optional": false
+      },
+      {
+        "name": "Tel şehriye",
+        "amount": "yarım su bardağı",
+        "optional": false
+      },
+      {
+        "name": "Zeytinyağı",
+        "amount": "1 yemek kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Su",
+        "amount": "4 su bardağı",
+        "optional": false
+      },
+      {
+        "name": "Tuz",
+        "amount": "yarım çay kaşığı",
+        "optional": true
+      },
+      {
+        "name": "Nane",
+        "amount": "1 çay kaşığı",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Domatesleri rendele. Yağla birlikte tencerede 4 dakika çevir.",
+      "Suyu ve dilersen tuzu ekle, kaynamaya bırak.",
+      "Tel şehriyeyi karıştırarak ekle. Yumuşayınca ocaktan al ve dilersen nane serp."
+    ]
+  },
+  {
+    "title": "Tarhana çorbası",
+    "category": "Çorba",
+    "summary": "Toz tarhanayı soğuk suyla açarak hazırlanan ev usulü çorba.",
+    "prep_minutes": 5,
+    "cook_minutes": 15,
+    "servings": 3,
+    "difficulty": "easy",
+    "cost_per_serving": "16.00",
+    "is_student": true,
+    "burners_required": 1,
+    "equipment": [
+      "Tencere"
+    ],
+    "ingredients": [
+      {
+        "name": "Toz tarhana",
+        "amount": "3 yemek kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Domates salçası",
+        "amount": "1 tatlı kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Tereyağı",
+        "amount": "1 tatlı kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Su",
+        "amount": "4 su bardağı",
+        "optional": false
+      },
+      {
+        "name": "Nane",
+        "amount": "1 çay kaşığı",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Tarhanayı toplam suyun bir bardağıyla pürüzsüz olana kadar karıştır.",
+      "Tereyağını erit ve salçayı kısa süre kavur. Kalan suyu ekle.",
+      "Açtığın tarhanayı karıştırarak dök. Kaynadıktan sonra 8 dakika kısık ateşte pişir ve istersen nane ekle."
+    ]
+  },
+  {
+    "title": "Patates çorbası",
+    "category": "Çorba",
+    "summary": "Patatesin kendi nişastasıyla koyulaşan sade çorba.",
+    "prep_minutes": 7,
+    "cook_minutes": 23,
+    "servings": 3,
+    "difficulty": "easy",
+    "cost_per_serving": "17.00",
+    "is_student": false,
+    "burners_required": 1,
+    "equipment": [
+      "Tencere",
+      "Blender"
+    ],
+    "ingredients": [
+      {
+        "name": "Patates",
+        "amount": "2 adet",
+        "optional": false
+      },
+      {
+        "name": "Soğan",
+        "amount": "1 adet",
+        "optional": false
+      },
+      {
+        "name": "Süt",
+        "amount": "yarım su bardağı",
+        "optional": false
+      },
+      {
+        "name": "Zeytinyağı",
+        "amount": "1 yemek kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Su",
+        "amount": "3 su bardağı",
+        "optional": false
+      },
+      {
+        "name": "Karabiber",
+        "amount": "1 tutam",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Soğanı ve patatesleri soyup küçük doğra. Yağda birkaç dakika çevir.",
+      "Suyu ekleyip patatesler çatalla kolayca ezilene kadar pişir.",
+      "Tencereyi ocaktan al. Biraz ılınınca el blenderıyla çek.",
+      "Sütü azar azar karıştırarak ekle. Yeniden ısıtıp dilersen karabiberle servis et."
+    ]
+  },
+  {
+    "title": "Ezogelin çorbası",
+    "category": "Çorba",
+    "summary": "Kırmızı mercimek, bulgur ve pirinç aynı tencerede buluşuyor.",
+    "prep_minutes": 8,
+    "cook_minutes": 32,
+    "servings": 5,
+    "difficulty": "medium",
+    "cost_per_serving": "18.00",
+    "is_student": false,
+    "burners_required": 1,
+    "equipment": [
+      "Tencere"
+    ],
+    "ingredients": [
+      {
+        "name": "Kırmızı mercimek",
+        "amount": "1 su bardağı",
+        "optional": false
+      },
+      {
+        "name": "Bulgur",
+        "amount": "2 yemek kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Pirinç",
+        "amount": "2 yemek kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Soğan",
+        "amount": "1 adet",
+        "optional": false
+      },
+      {
+        "name": "Domates salçası",
+        "amount": "1 yemek kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Zeytinyağı",
+        "amount": "2 yemek kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Su",
+        "amount": "7 su bardağı",
+        "optional": false
+      },
+      {
+        "name": "Nane",
+        "amount": "1 tatlı kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Tuz",
+        "amount": "1 çay kaşığı",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Mercimeği, pirinci ve bulguru yıkayıp süz. Soğanı ince doğra.",
+      "Soğanı yağda yumuşat. Salçayı ve naneyi ekleyip bir dakika çevir.",
+      "Tahılları, mercimeği ve suyu ekle. Kaynayınca ateşi kıs ve ara sıra karıştır.",
+      "Taneler iyice yumuşayınca kıvamını kontrol et. İstersen tuz ekle."
+    ]
+  },
+  {
+    "title": "Yoğurtlu pirinç çorbası",
+    "category": "Çorba",
+    "summary": "Naneli yoğurt terbiyesiyle hazırlanan hafif pirinç çorbası.",
+    "prep_minutes": 5,
+    "cook_minutes": 25,
+    "servings": 4,
+    "difficulty": "medium",
+    "cost_per_serving": "18.00",
+    "is_student": false,
+    "burners_required": 1,
+    "equipment": [
+      "Tencere"
+    ],
+    "ingredients": [
+      {
+        "name": "Yoğurt",
+        "amount": "1 su bardağı",
+        "optional": false
+      },
+      {
+        "name": "Pirinç",
+        "amount": "yarım su bardağı",
+        "optional": false
+      },
+      {
+        "name": "Un",
+        "amount": "1 yemek kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Su",
+        "amount": "5 su bardağı",
+        "optional": false
+      },
+      {
+        "name": "Nane",
+        "amount": "1 tatlı kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Tuz",
+        "amount": "yarım çay kaşığı",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Pirinci yıka. Suyla birlikte tencereye koyup iyice yumuşayana kadar pişir.",
+      "Yoğurdu unla pürüzsüz olana kadar çırp. Pirincin sıcak suyundan azar azar ekleyip karışımı ılıt.",
+      "Terbiyeyi tencereye ince ince dökerken sürekli karıştır.",
+      "Hafifçe kaynadığında 5 dakika daha pişir. Nane ve dilersen tuz ekle."
+    ]
+  },
+  {
+    "title": "Köz biber çorbası",
+    "category": "Çorba",
+    "summary": "Hazır közlenmiş biber ve domatesle yoğun kıvamlı çorba.",
+    "prep_minutes": 6,
+    "cook_minutes": 17,
+    "servings": 3,
+    "difficulty": "easy",
+    "cost_per_serving": "27.00",
+    "is_student": false,
+    "burners_required": 1,
+    "equipment": [
+      "Tencere",
+      "Blender"
+    ],
+    "ingredients": [
+      {
+        "name": "Közlenmiş kırmızı biber",
+        "amount": "3 adet",
+        "optional": false
+      },
+      {
+        "name": "Domates",
+        "amount": "2 adet",
+        "optional": false
+      },
+      {
+        "name": "Sarımsak",
+        "amount": "1 diş",
+        "optional": false
+      },
+      {
+        "name": "Zeytinyağı",
+        "amount": "1 yemek kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Su",
+        "amount": "3 su bardağı",
+        "optional": false
+      },
+      {
+        "name": "Tuz",
+        "amount": "yarım çay kaşığı",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Biberlerin suyunu süz, domatesleri ve sarımsağı doğra.",
+      "Sarımsağı yağda kısa süre çevir. Biberlerle domatesleri ekleyip 4 dakika pişir.",
+      "Suyu ekleyip 12 dakika kaynat. Ocaktan alıp biraz ılındığında el blenderıyla çek ve dilersen tuzla tatlandır."
+    ]
+  },
+  {
+    "title": "Domatesli bulgur pilavı",
+    "category": "Ana Yemek",
+    "summary": "Tek tencerede, taze domatesle tane tane bulgur pilavı.",
+    "prep_minutes": 5,
+    "cook_minutes": 20,
+    "servings": 3,
+    "difficulty": "easy",
+    "cost_per_serving": "19.00",
+    "is_student": true,
+    "burners_required": 1,
+    "equipment": [
+      "Tencere"
+    ],
+    "ingredients": [
+      {
+        "name": "Bulgur",
+        "amount": "1 su bardağı",
+        "optional": false
+      },
+      {
+        "name": "Domates",
+        "amount": "2 adet",
+        "optional": false
+      },
+      {
+        "name": "Soğan",
+        "amount": "1 adet",
+        "optional": false
+      },
+      {
+        "name": "Zeytinyağı",
+        "amount": "1 yemek kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Su",
+        "amount": "1,5 su bardağı",
+        "optional": false
+      },
+      {
+        "name": "Tuz",
+        "amount": "yarım çay kaşığı",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Soğanı ince, domatesi küçük küpler halinde doğra. Soğanı yağda yumuşat.",
+      "Domatesi ekleyip biraz pişir. Bulguru katıp bir dakika çevir.",
+      "Suyu ve dilersen tuzu ekle. Kapağı kapalı olarak kısık ateşte suyunu çektir, ardından 5 dakika dinlendir."
+    ]
+  },
+  {
+    "title": "Salçalı nohut yemeği",
+    "category": "Ana Yemek",
+    "summary": "Haşlanmış nohutla bekleme gerektirmeyen sulu tencere yemeği.",
+    "prep_minutes": 5,
+    "cook_minutes": 15,
+    "servings": 2,
+    "difficulty": "easy",
+    "cost_per_serving": "28.00",
+    "is_student": true,
+    "burners_required": 1,
+    "equipment": [
+      "Tencere"
+    ],
+    "ingredients": [
+      {
+        "name": "Haşlanmış nohut",
+        "amount": "2 su bardağı",
+        "optional": false
+      },
+      {
+        "name": "Soğan",
+        "amount": "1 adet",
+        "optional": false
+      },
+      {
+        "name": "Domates salçası",
+        "amount": "1 yemek kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Sıvı yağ",
+        "amount": "1 yemek kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Su",
+        "amount": "1,5 su bardağı",
+        "optional": false
+      },
+      {
+        "name": "Kimyon",
+        "amount": "1 tutam",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Soğanı küçük doğra ve yağda yumuşat.",
+      "Salçayı ilave edip 1 dakika çevir. Suyu ekleyip salçayı aç.",
+      "Süzülmüş nohudu kat. Yaklaşık 10 dakika hafifçe kaynat ve dilersen kimyon serp."
+    ]
+  },
+  {
+    "title": "Fırında sebzeli patates",
+    "category": "Ana Yemek",
+    "summary": "Patates, havuç ve kabağı tek tepside kızartan baharatlı sebze yemeği.",
+    "prep_minutes": 10,
+    "cook_minutes": 35,
+    "servings": 3,
+    "difficulty": "easy",
+    "cost_per_serving": "27.00",
+    "is_student": false,
+    "burners_required": 0,
+    "equipment": [
+      "Fırın",
+      "Fırın tepsisi"
+    ],
+    "ingredients": [
+      {
+        "name": "Patates",
+        "amount": "3 adet",
+        "optional": false
+      },
+      {
+        "name": "Havuç",
+        "amount": "2 adet",
+        "optional": false
+      },
+      {
+        "name": "Kabak",
+        "amount": "1 adet",
+        "optional": false
+      },
+      {
+        "name": "Zeytinyağı",
+        "amount": "2 yemek kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Kekik",
+        "amount": "1 tatlı kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Tuz",
+        "amount": "1 çay kaşığı",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Fırını 200 °C'ye ayarla. Patatesi ve havucu ince, kabağı biraz daha kalın dilimle.",
+      "Sebzeleri yağ, kekik ve istersen tuzla harmanla. Tepsiye tek kat yay.",
+      "Yaklaşık 35 dakika pişir. Sürenin ortasında çevir ve patatesler yumuşayıp kenarları kızarınca çıkar."
+    ]
+  },
+  {
+    "title": "Yeşil mercimekli bulgur",
+    "category": "Ana Yemek",
+    "summary": "Önceden haşlanmış mercimekle hazırlanan iki kişilik pilav.",
+    "prep_minutes": 5,
+    "cook_minutes": 20,
+    "servings": 2,
+    "difficulty": "easy",
+    "cost_per_serving": "26.00",
+    "is_student": false,
+    "burners_required": 1,
+    "equipment": [
+      "Tencere"
+    ],
+    "ingredients": [
+      {
+        "name": "Haşlanmış yeşil mercimek",
+        "amount": "1 su bardağı",
+        "optional": false
+      },
+      {
+        "name": "Bulgur",
+        "amount": "1 su bardağı",
+        "optional": false
+      },
+      {
+        "name": "Soğan",
+        "amount": "1 adet",
+        "optional": false
+      },
+      {
+        "name": "Zeytinyağı",
+        "amount": "1 yemek kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Su",
+        "amount": "2 su bardağı",
+        "optional": false
+      },
+      {
+        "name": "Karabiber",
+        "amount": "1 tutam",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "İnce doğranmış soğanı yağda çevir. Bulguru katıp karıştır.",
+      "Suyu ekle, kapağı kapatıp kısık ateşte pişir.",
+      "Suyunu çekmeye yakın süzülmüş mercimeği ekle. Birkaç dakika daha pişirip dinlendir ve dilersen karabiber ekle."
+    ]
+  },
+  {
+    "title": "Kabak mücveri",
+    "category": "Ana Yemek",
+    "summary": "Rendelenmiş kabak, dereotu ve beyaz peynirle küçük tava mücverleri.",
+    "prep_minutes": 12,
+    "cook_minutes": 18,
+    "servings": 3,
+    "difficulty": "medium",
+    "cost_per_serving": "35.00",
+    "is_student": false,
+    "burners_required": 1,
+    "equipment": [
+      "Tava",
+      "Rende"
+    ],
+    "ingredients": [
+      {
+        "name": "Kabak",
+        "amount": "2 adet",
+        "optional": false
+      },
+      {
+        "name": "Yumurta",
+        "amount": "2 adet",
+        "optional": false
+      },
+      {
+        "name": "Un",
+        "amount": "4 yemek kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Dereotu",
+        "amount": "6 dal",
+        "optional": false
+      },
+      {
+        "name": "Beyaz peynir",
+        "amount": "60 g",
+        "optional": false
+      },
+      {
+        "name": "Sıvı yağ",
+        "amount": "3 yemek kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Karabiber",
+        "amount": "1 tutam",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Kabakları rendele ve suyunu iyice sık. Dereotunu ince kıy.",
+      "Yumurtayı çırp. Un, kabak, peynir ve dereotuyla karıştır. Dilersen karabiber kat.",
+      "Yağı tavada ısıt. Harcı kaşıkla küçük parçalar halinde bırakıp incelt.",
+      "Orta ateşte iki tarafı kızarana ve içi tamamen pişene kadar çevirerek pişir."
+    ]
+  },
+  {
+    "title": "Biber dolması",
+    "category": "Ana Yemek",
+    "summary": "Domatesli pirinç harcıyla tencerede ağır ağır pişen dolma.",
+    "prep_minutes": 20,
+    "cook_minutes": 40,
+    "servings": 4,
+    "difficulty": "hard",
+    "cost_per_serving": "39.00",
+    "is_student": false,
+    "burners_required": 1,
+    "equipment": [
+      "Tencere"
+    ],
+    "ingredients": [
+      {
+        "name": "Dolmalık biber",
+        "amount": "8 adet",
+        "optional": false
+      },
+      {
+        "name": "Pirinç",
+        "amount": "1 su bardağı",
+        "optional": false
+      },
+      {
+        "name": "Soğan",
+        "amount": "1 adet",
+        "optional": false
+      },
+      {
+        "name": "Domates",
+        "amount": "2 adet",
+        "optional": false
+      },
+      {
+        "name": "Domates salçası",
+        "amount": "1 yemek kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Zeytinyağı",
+        "amount": "3 yemek kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Su",
+        "amount": "2 su bardağı",
+        "optional": false
+      },
+      {
+        "name": "Nane",
+        "amount": "1 tatlı kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Tuz",
+        "amount": "1 çay kaşığı",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Biberlerin üstünü kapak gibi kesip çekirdekleri çıkar. Pirinci yıka ve süz.",
+      "İnce kıyılmış soğanı ve domatesleri pirinç, yağ, nane ve dilersen tuzla karıştır.",
+      "Biberleri üstlerinde birer parmak boşluk bırakacak şekilde doldur, kapaklarını yerleştir ve tencereye dik diz.",
+      "Salçayı suyla açıp biberlerin arasından tencereye dök. Kapağı kapalı olarak kısık ateşte pirinç yumuşayana kadar yaklaşık 40 dakika pişir."
+    ]
+  },
+  {
+    "title": "Nohutlu ıspanak",
+    "category": "Ana Yemek",
+    "summary": "Ispanak ve haşlanmış nohudu bir araya getiren sulu sebze yemeği.",
+    "prep_minutes": 10,
+    "cook_minutes": 18,
+    "servings": 3,
+    "difficulty": "easy",
+    "cost_per_serving": "31.00",
+    "is_student": false,
+    "burners_required": 1,
+    "equipment": [
+      "Tencere"
+    ],
+    "ingredients": [
+      {
+        "name": "Ispanak",
+        "amount": "500 g",
+        "optional": false
+      },
+      {
+        "name": "Haşlanmış nohut",
+        "amount": "1 su bardağı",
+        "optional": false
+      },
+      {
+        "name": "Soğan",
+        "amount": "1 adet",
+        "optional": false
+      },
+      {
+        "name": "Domates salçası",
+        "amount": "1 tatlı kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Zeytinyağı",
+        "amount": "1 yemek kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Su",
+        "amount": "yarım su bardağı",
+        "optional": false
+      },
+      {
+        "name": "Tuz",
+        "amount": "yarım çay kaşığı",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Ispanağı iyice yıka, süz ve iri doğra. Soğanı ince kıy.",
+      "Soğanı yağda yumuşat. Salçayı ekleyip karıştır ve ıspanağı azar azar tencereye al.",
+      "Ispanak solunca nohudu ve suyu ekle. Dilersen tuz kat ve kapağı kapalı olarak saplar yumuşayana kadar pişir."
+    ]
+  },
+  {
+    "title": "Tek tencerede salçalı makarna",
+    "category": "Makarna",
+    "summary": "Makarna kendi sosunda piştiği için süzgece gerek kalmaz.",
+    "prep_minutes": 3,
+    "cook_minutes": 15,
+    "servings": 2,
+    "difficulty": "easy",
+    "cost_per_serving": "18.00",
+    "is_student": true,
+    "burners_required": 1,
+    "equipment": [
+      "Tencere"
+    ],
+    "ingredients": [
+      {
+        "name": "Makarna",
+        "amount": "200 g",
+        "optional": false
+      },
+      {
+        "name": "Domates salçası",
+        "amount": "1 yemek kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Sıvı yağ",
+        "amount": "1 yemek kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Su",
+        "amount": "2,5 su bardağı",
+        "optional": false
+      },
+      {
+        "name": "Tuz",
+        "amount": "yarım çay kaşığı",
+        "optional": true
+      },
+      {
+        "name": "Kekik",
+        "amount": "1 tutam",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Yağı tencerede ısıtıp salçayı bir dakika çevir.",
+      "Suyu ve dilersen tuzu ekleyip kaynat. Kısa makarnayı ilave et.",
+      "Ara sıra karıştırarak makarna yumuşayana kadar pişir. Gerekirse biraz su ekle, dilersen kekikle bitir."
+    ]
+  },
+  {
+    "title": "Yoğurtlu makarna",
+    "category": "Makarna",
+    "summary": "Sarımsaklı yoğurtla karıştırılan tek tencerelik öğrenci klasiği.",
+    "prep_minutes": 3,
+    "cook_minutes": 15,
+    "servings": 2,
+    "difficulty": "easy",
+    "cost_per_serving": "22.00",
+    "is_student": true,
+    "burners_required": 1,
+    "equipment": [
+      "Tencere",
+      "Süzgeç"
+    ],
+    "ingredients": [
+      {
+        "name": "Makarna",
+        "amount": "200 g",
+        "optional": false
+      },
+      {
+        "name": "Yoğurt",
+        "amount": "1 su bardağı",
+        "optional": false
+      },
+      {
+        "name": "Sarımsak",
+        "amount": "1 diş",
+        "optional": false
+      },
+      {
+        "name": "Su",
+        "amount": "1,5 litre",
+        "optional": false
+      },
+      {
+        "name": "Tuz",
+        "amount": "yarım çay kaşığı",
+        "optional": true
+      },
+      {
+        "name": "Nane",
+        "amount": "1 tutam",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Suyu kaynat, makarnayı ekle ve paket süresine göre pişir.",
+      "Sarımsağı ez. Yoğurt ve dilersen tuzla pürüzsüz olana kadar karıştır.",
+      "Makarnayı süzüp ilk sıcaklığını çıkar. Yoğurtla karıştır ve dilersen nane serp."
+    ]
+  },
+  {
+    "title": "Domates soslu spagetti",
+    "category": "Makarna",
+    "summary": "İki ocak gözünde makarna ve taze domates sosu aynı anda hazırlanır.",
+    "prep_minutes": 5,
+    "cook_minutes": 15,
+    "servings": 2,
+    "difficulty": "easy",
+    "cost_per_serving": "27.00",
+    "is_student": false,
+    "burners_required": 2,
+    "equipment": [
+      "Tencere",
+      "Tava",
+      "Süzgeç"
+    ],
+    "ingredients": [
+      {
+        "name": "Spagetti",
+        "amount": "200 g",
+        "optional": false
+      },
+      {
+        "name": "Domates",
+        "amount": "3 adet",
+        "optional": false
+      },
+      {
+        "name": "Sarımsak",
+        "amount": "2 diş",
+        "optional": false
+      },
+      {
+        "name": "Zeytinyağı",
+        "amount": "1 yemek kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Su",
+        "amount": "2 litre",
+        "optional": false
+      },
+      {
+        "name": "Fesleğen",
+        "amount": "4 yaprak",
+        "optional": true
+      },
+      {
+        "name": "Tuz",
+        "amount": "yarım çay kaşığı",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Domatesi küçük doğra, sarımsağı ince kıy. Tencerede suyu kaynatıp spagettiyi ekle.",
+      "Makarna pişerken diğer gözde tavayı ısıt. Sarımsağı yağda kısa süre çevir, domatesleri ekleyip koyulaştır.",
+      "Makarnadan bir kepçe pişirme suyu ayır ve makarnayı süz. Sosla karıştır, gerekirse ayırdığın sudan ekle.",
+      "Dilersen tuz ve fesleğenle tatlandır."
+    ]
+  },
+  {
+    "title": "Ton balıklı makarna",
+    "category": "Makarna",
+    "summary": "Konserve ton balığı ve mısırla limonlu bir makarna.",
+    "prep_minutes": 4,
+    "cook_minutes": 15,
+    "servings": 2,
+    "difficulty": "easy",
+    "cost_per_serving": "48.00",
+    "is_student": false,
+    "burners_required": 1,
+    "equipment": [
+      "Tencere",
+      "Süzgeç"
+    ],
+    "ingredients": [
+      {
+        "name": "Makarna",
+        "amount": "200 g",
+        "optional": false
+      },
+      {
+        "name": "Ton balığı konservesi",
+        "amount": "1 küçük kutu",
+        "optional": false
+      },
+      {
+        "name": "Konserve mısır",
+        "amount": "4 yemek kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Limon",
+        "amount": "yarım adet",
+        "optional": false
+      },
+      {
+        "name": "Su",
+        "amount": "1,5 litre",
+        "optional": false
+      },
+      {
+        "name": "Maydanoz",
+        "amount": "3 dal",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Makarnayı kaynar suda paket süresine göre pişir ve süz.",
+      "Ton balığıyla mısırın suyunu süz. Balığı çatalla iri parçalara ayır.",
+      "Makarnayla birleştirip limon suyu gezdir. Dilersen ince kıyılmış maydanoz ekle."
+    ]
+  },
+  {
+    "title": "Mantarlı kremalı makarna",
+    "category": "Makarna",
+    "summary": "Mantarın suyunu çektirip kremayla bağlanan tavada makarna.",
+    "prep_minutes": 8,
+    "cook_minutes": 18,
+    "servings": 2,
+    "difficulty": "medium",
+    "cost_per_serving": "53.00",
+    "is_student": false,
+    "burners_required": 2,
+    "equipment": [
+      "Tencere",
+      "Tava",
+      "Süzgeç"
+    ],
+    "ingredients": [
+      {
+        "name": "Makarna",
+        "amount": "200 g",
+        "optional": false
+      },
+      {
+        "name": "Mantar",
+        "amount": "200 g",
+        "optional": false
+      },
+      {
+        "name": "Krema",
+        "amount": "100 ml",
+        "optional": false
+      },
+      {
+        "name": "Zeytinyağı",
+        "amount": "1 yemek kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Su",
+        "amount": "1,5 litre",
+        "optional": false
+      },
+      {
+        "name": "Karabiber",
+        "amount": "1 tutam",
+        "optional": true
+      },
+      {
+        "name": "Tuz",
+        "amount": "yarım çay kaşığı",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Mantarları temizleyip ince dilimle. Makarnayı tencerede kaynayan suya koy.",
+      "İkinci ocakta mantarları yağla geniş tavada suyunu bırakıp çekene kadar pişir.",
+      "Kremayı ekleyip ateşi kıs. İstersen tuz ve karabiber kat.",
+      "Makarnayı süzüp sosa aktar. Karıştırarak 1 dakika birlikte pişir."
+    ]
+  },
+  {
+    "title": "Peynirli erişte",
+    "category": "Makarna",
+    "summary": "Kavrulup suyunu çekerek pişen erişteye beyaz peynir eşlik eder.",
+    "prep_minutes": 3,
+    "cook_minutes": 14,
+    "servings": 2,
+    "difficulty": "easy",
+    "cost_per_serving": "26.00",
+    "is_student": true,
+    "burners_required": 1,
+    "equipment": [
+      "Tencere"
+    ],
+    "ingredients": [
+      {
+        "name": "Erişte",
+        "amount": "1,5 su bardağı",
+        "optional": false
+      },
+      {
+        "name": "Tereyağı",
+        "amount": "1 yemek kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Beyaz peynir",
+        "amount": "60 g",
+        "optional": false
+      },
+      {
+        "name": "Su",
+        "amount": "2 su bardağı",
+        "optional": false
+      },
+      {
+        "name": "Ceviz",
+        "amount": "2 yemek kaşığı",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Tereyağını erit. Erişteyi rengi hafifçe dönene kadar karıştırarak kavur.",
+      "Suyu ekle, kısık ateşte erişte yumuşayana kadar pişir. Gerekirse az su ilave et.",
+      "Ocağı kapatıp beyaz peyniri ufala. Dilersen üzerine kırılmış ceviz serp."
+    ]
+  },
+  {
+    "title": "Fırında kaşarlı makarna",
+    "category": "Makarna",
+    "summary": "Yoğurtlu sos ve kaşarla fırında üzeri kızaran makarna.",
+    "prep_minutes": 8,
+    "cook_minutes": 32,
+    "servings": 4,
+    "difficulty": "medium",
+    "cost_per_serving": "33.00",
+    "is_student": false,
+    "burners_required": 1,
+    "equipment": [
+      "Tencere",
+      "Süzgeç",
+      "Fırın",
+      "Fırın kabı"
+    ],
+    "ingredients": [
+      {
+        "name": "Makarna",
+        "amount": "350 g",
+        "optional": false
+      },
+      {
+        "name": "Yoğurt",
+        "amount": "1 su bardağı",
+        "optional": false
+      },
+      {
+        "name": "Yumurta",
+        "amount": "2 adet",
+        "optional": false
+      },
+      {
+        "name": "Kaşar peyniri",
+        "amount": "100 g",
+        "optional": false
+      },
+      {
+        "name": "Su",
+        "amount": "2 litre",
+        "optional": false
+      },
+      {
+        "name": "Karabiber",
+        "amount": "1 tutam",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Fırını 190 °C'ye ısıt. Makarnayı kaynar suda paket süresinden 2 dakika kısa pişirip süz.",
+      "Yoğurtla yumurtaları çırp, istersen karabiber ekle. Ilınmış makarnayla karıştır.",
+      "Karışımı fırın kabına yayıp ince dilimlenmiş kaşarı üzerine koy.",
+      "Sos tamamen pişip üzeri kızarana kadar yaklaşık 20 dakika fırınla."
+    ]
+  },
+  {
+    "title": "Çoban salatası",
+    "category": "Salata",
+    "summary": "Domates, salatalık ve biberle limonlu sofra salatası.",
+    "prep_minutes": 8,
+    "cook_minutes": 0,
+    "servings": 2,
+    "difficulty": "easy",
+    "cost_per_serving": "18.00",
+    "is_student": false,
+    "burners_required": 0,
+    "equipment": [],
+    "ingredients": [
+      {
+        "name": "Domates",
+        "amount": "2 adet",
+        "optional": false
+      },
+      {
+        "name": "Salatalık",
+        "amount": "1 adet",
+        "optional": false
+      },
+      {
+        "name": "Yeşil biber",
+        "amount": "1 adet",
+        "optional": false
+      },
+      {
+        "name": "Soğan",
+        "amount": "yarım adet",
+        "optional": false
+      },
+      {
+        "name": "Limon",
+        "amount": "yarım adet",
+        "optional": false
+      },
+      {
+        "name": "Zeytinyağı",
+        "amount": "1 yemek kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Tuz",
+        "amount": "1 tutam",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Sebzeleri yıka. Domates, salatalık ve biberi benzer büyüklükte küp küp doğra.",
+      "Soğanı ince kıyıp sebzelere ekle.",
+      "Limon suyu ve zeytinyağını çırpıp salataya gezdir. İstersen tuz ekle."
+    ]
+  },
+  {
+    "title": "Yoğurtlu nohut salatası",
+    "category": "Salata",
+    "summary": "Haşlanmış nohut ve salatalıkla ocaksız öğle yemeği.",
+    "prep_minutes": 6,
+    "cook_minutes": 0,
+    "servings": 1,
+    "difficulty": "easy",
+    "cost_per_serving": "27.00",
+    "is_student": true,
+    "burners_required": 0,
+    "equipment": [],
+    "ingredients": [
+      {
+        "name": "Haşlanmış nohut",
+        "amount": "1 su bardağı",
+        "optional": false
+      },
+      {
+        "name": "Salatalık",
+        "amount": "1 adet",
+        "optional": false
+      },
+      {
+        "name": "Yoğurt",
+        "amount": "4 yemek kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Nane",
+        "amount": "1 çay kaşığı",
+        "optional": true
+      },
+      {
+        "name": "Tuz",
+        "amount": "1 tutam",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Nohudu süz ve salatalığı küçük küplere ayır.",
+      "Yoğurdu bir kasede çırp. İstersen nane ve tuz kat.",
+      "Nohutla salatalığı yoğurda ekleyip karıştır ve servis et."
+    ]
+  },
+  {
+    "title": "Ton balıklı mısır salatası",
+    "category": "Salata",
+    "summary": "Marul üzerinde limonlu ton balığı ve mısır.",
+    "prep_minutes": 7,
+    "cook_minutes": 0,
+    "servings": 1,
+    "difficulty": "easy",
+    "cost_per_serving": "54.00",
+    "is_student": false,
+    "burners_required": 0,
+    "equipment": [],
+    "ingredients": [
+      {
+        "name": "Ton balığı konservesi",
+        "amount": "1 küçük kutu",
+        "optional": false
+      },
+      {
+        "name": "Konserve mısır",
+        "amount": "3 yemek kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Marul",
+        "amount": "4 yaprak",
+        "optional": false
+      },
+      {
+        "name": "Limon",
+        "amount": "yarım adet",
+        "optional": false
+      },
+      {
+        "name": "Zeytinyağı",
+        "amount": "1 tatlı kaşığı",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Marulu yıkayıp kurut ve iri parçalara ayır.",
+      "Ton balığıyla mısırı süzüp marulun üzerine yerleştir.",
+      "Limonu sık. İstersen zeytinyağı ekleyip nazikçe karıştır."
+    ]
+  },
+  {
+    "title": "Patates salatası",
+    "category": "Salata",
+    "summary": "Limon ve maydanozla tatlandırılmış ılık patates salatası.",
+    "prep_minutes": 8,
+    "cook_minutes": 15,
+    "servings": 3,
+    "difficulty": "easy",
+    "cost_per_serving": "18.00",
+    "is_student": false,
+    "burners_required": 1,
+    "equipment": [
+      "Tencere",
+      "Süzgeç"
+    ],
+    "ingredients": [
+      {
+        "name": "Patates",
+        "amount": "3 adet",
+        "optional": false
+      },
+      {
+        "name": "Soğan",
+        "amount": "yarım adet",
+        "optional": false
+      },
+      {
+        "name": "Maydanoz",
+        "amount": "8 dal",
+        "optional": false
+      },
+      {
+        "name": "Limon",
+        "amount": "1 adet",
+        "optional": false
+      },
+      {
+        "name": "Zeytinyağı",
+        "amount": "2 yemek kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Su",
+        "amount": "1 litre",
+        "optional": false
+      },
+      {
+        "name": "Pul biber",
+        "amount": "1 çay kaşığı",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Patatesleri soyup küp küp kes. Suda çatalla kolayca delinecek kıvama gelene kadar haşla.",
+      "Süz ve biraz ılıt. Soğanı ince dilimle, maydanozu kıy.",
+      "Patatesleri diğer malzemelerle birleştir. Limon suyu ve yağ gezdir, dilersen pul biber ekle."
+    ]
+  },
+  {
+    "title": "Mercimekli renkli salata",
+    "category": "Salata",
+    "summary": "Kırmızı biber ve limonla ferah bir bakliyat salatası.",
+    "prep_minutes": 9,
+    "cook_minutes": 0,
+    "servings": 2,
+    "difficulty": "easy",
+    "cost_per_serving": "24.00",
+    "is_student": false,
+    "burners_required": 0,
+    "equipment": [],
+    "ingredients": [
+      {
+        "name": "Haşlanmış yeşil mercimek",
+        "amount": "1,5 su bardağı",
+        "optional": false
+      },
+      {
+        "name": "Kapya biber",
+        "amount": "1 adet",
+        "optional": false
+      },
+      {
+        "name": "Salatalık",
+        "amount": "1 adet",
+        "optional": false
+      },
+      {
+        "name": "Maydanoz",
+        "amount": "5 dal",
+        "optional": false
+      },
+      {
+        "name": "Limon",
+        "amount": "yarım adet",
+        "optional": false
+      },
+      {
+        "name": "Zeytinyağı",
+        "amount": "1 yemek kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Tuz",
+        "amount": "1 tutam",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Mercimeği süz ve geniş bir kaseye al.",
+      "Biberi ve salatalığı küçük doğra, maydanozu ince kıyıp hepsini mercimeğe kat.",
+      "Limon suyu ve yağla karıştır. Dilersen tuz ekle."
+    ]
+  },
+  {
+    "title": "Kolay kısır",
+    "category": "Salata",
+    "summary": "İnce bulguru sıcak suda şişirerek hazırlanan salçalı kısır.",
+    "prep_minutes": 15,
+    "cook_minutes": 5,
+    "servings": 3,
+    "difficulty": "easy",
+    "cost_per_serving": "21.00",
+    "is_student": true,
+    "burners_required": 0,
+    "equipment": [
+      "Su ısıtıcısı"
+    ],
+    "ingredients": [
+      {
+        "name": "İnce bulgur",
+        "amount": "1 su bardağı",
+        "optional": false
+      },
+      {
+        "name": "Su",
+        "amount": "1 su bardağı",
+        "optional": false
+      },
+      {
+        "name": "Domates salçası",
+        "amount": "1 yemek kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Maydanoz",
+        "amount": "8 dal",
+        "optional": false
+      },
+      {
+        "name": "Salatalık",
+        "amount": "1 adet",
+        "optional": false
+      },
+      {
+        "name": "Limon",
+        "amount": "1 adet",
+        "optional": false
+      },
+      {
+        "name": "Zeytinyağı",
+        "amount": "2 yemek kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Nar ekşisi",
+        "amount": "1 yemek kaşığı",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Suyu ısıtıcıda kaynatıp ısıya dayanıklı bir kasedeki ince bulgurun üzerine dök. Üzerini kapatıp 10 dakika beklet.",
+      "Bu sırada maydanozu kıy ve salatalığı küçük doğra.",
+      "Şişen bulgura salçayı ve yağı yedir. Ilıyınca sebzeleri kat, limon suyu ve dilersen nar ekşisi ekle."
+    ]
+  },
+  {
+    "title": "Havuç tarator",
+    "category": "Salata",
+    "summary": "Hafifçe sotelenmiş havuçla sarımsaklı yoğurt.",
+    "prep_minutes": 8,
+    "cook_minutes": 6,
+    "servings": 2,
+    "difficulty": "easy",
+    "cost_per_serving": "17.00",
+    "is_student": false,
+    "burners_required": 1,
+    "equipment": [
+      "Tava",
+      "Rende"
+    ],
+    "ingredients": [
+      {
+        "name": "Havuç",
+        "amount": "2 adet",
+        "optional": false
+      },
+      {
+        "name": "Yoğurt",
+        "amount": "5 yemek kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Sarımsak",
+        "amount": "1 diş",
+        "optional": false
+      },
+      {
+        "name": "Zeytinyağı",
+        "amount": "1 yemek kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Ceviz",
+        "amount": "1 yemek kaşığı",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Havuçları soyup rendele. Yağda 5–6 dakika karıştırarak yumuşat.",
+      "Havuçları geniş bir tabağa yayıp ılıt. Sarımsağı ezerek yoğurda kat.",
+      "Havuçla yoğurdu birleştir ve dilersen cevizle süsle."
+    ]
+  },
+  {
+    "title": "Lavaş pizza",
+    "category": "Pratik",
+    "summary": "Tavada eriyen kaşarı ve ince tabanıyla hızlı pizza.",
+    "prep_minutes": 4,
+    "cook_minutes": 6,
+    "servings": 1,
+    "difficulty": "easy",
+    "cost_per_serving": "29.00",
+    "is_student": true,
+    "burners_required": 1,
+    "equipment": [
+      "Tava"
+    ],
+    "ingredients": [
+      {
+        "name": "Lavaş",
+        "amount": "1 adet",
+        "optional": false
+      },
+      {
+        "name": "Domates salçası",
+        "amount": "1 tatlı kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Su",
+        "amount": "1 yemek kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Kaşar peyniri",
+        "amount": "50 g",
+        "optional": false
+      },
+      {
+        "name": "Konserve mısır",
+        "amount": "2 yemek kaşığı",
+        "optional": true
+      },
+      {
+        "name": "Kekik",
+        "amount": "1 tutam",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Salçayı suyla açıp lavaşa ince bir tabaka halinde sür.",
+      "Lavaşı tavaya koy. İnce kesilmiş kaşarı üzerine diz, dilersen mısır ve kekik ekle.",
+      "Kapağı kapatıp kısık ateşte peynir eriyene ve taban çıtırlaşana kadar ısıt."
+    ]
+  },
+  {
+    "title": "Mikrodalgada kumpir",
+    "category": "Pratik",
+    "summary": "Bir patatesi mikrodalgada yumuşatıp içini kaşarla karıştır.",
+    "prep_minutes": 4,
+    "cook_minutes": 10,
+    "servings": 1,
+    "difficulty": "easy",
+    "cost_per_serving": "30.00",
+    "is_student": true,
+    "burners_required": 0,
+    "equipment": [
+      "Mikrodalga"
+    ],
+    "ingredients": [
+      {
+        "name": "Patates",
+        "amount": "1 orta boy",
+        "optional": false
+      },
+      {
+        "name": "Kaşar peyniri",
+        "amount": "30 g",
+        "optional": false
+      },
+      {
+        "name": "Tereyağı",
+        "amount": "1 tatlı kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Konserve mısır",
+        "amount": "2 yemek kaşığı",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Patatesi yıka ve kabuğunu çatalla birkaç yerinden del. Mikrodalgaya uygun tabağa koy.",
+      "800 W ayarında 4 dakika pişir. Dikkatle çevirip 3 dakika daha pişir, yumuşayana kadar kısa aralıklarla sürdür.",
+      "Biraz dinlendirip ortasını aç. İçini tereyağı ve ince kesilmiş kaşarla ez, dilersen mısır ekle."
+    ]
+  },
+  {
+    "title": "Nohutlu dürüm",
+    "category": "Pratik",
+    "summary": "Yoğurtlu nohut ezmesiyle ocak kullanmadan doyurucu bir dürüm.",
+    "prep_minutes": 7,
+    "cook_minutes": 0,
+    "servings": 1,
+    "difficulty": "easy",
+    "cost_per_serving": "26.00",
+    "is_student": true,
+    "burners_required": 0,
+    "equipment": [],
+    "ingredients": [
+      {
+        "name": "Lavaş",
+        "amount": "1 adet",
+        "optional": false
+      },
+      {
+        "name": "Haşlanmış nohut",
+        "amount": "yarım su bardağı",
+        "optional": false
+      },
+      {
+        "name": "Yoğurt",
+        "amount": "2 yemek kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Salatalık",
+        "amount": "yarım adet",
+        "optional": false
+      },
+      {
+        "name": "Kimyon",
+        "amount": "1 tutam",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Nohudu süz ve çatalla hafifçe ez. Yoğurtla karıştırıp dilersen kimyon ekle.",
+      "Salatalığı uzun ince şeritlere kes. Nohutlu karışımı lavaşın ortasına yay.",
+      "Salatalığı üzerine yerleştir, kenarları içe katla ve sıkıca sar."
+    ]
+  },
+  {
+    "title": "Tavada domatesli yumurta",
+    "category": "Pratik",
+    "summary": "Yalnızca domates ve yumurtayla yağ eklemeden pişen pratik öğün.",
+    "prep_minutes": 3,
+    "cook_minutes": 9,
+    "servings": 1,
+    "difficulty": "easy",
+    "cost_per_serving": "20.00",
+    "is_student": true,
+    "burners_required": 1,
+    "equipment": [
+      "Tava"
+    ],
+    "ingredients": [
+      {
+        "name": "Domates",
+        "amount": "2 adet",
+        "optional": false
+      },
+      {
+        "name": "Yumurta",
+        "amount": "2 adet",
+        "optional": false
+      },
+      {
+        "name": "Tuz",
+        "amount": "1 tutam",
+        "optional": true
+      },
+      {
+        "name": "Karabiber",
+        "amount": "1 tutam",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Domatesleri küçük doğra ve suyuyla birlikte yapışmaz tavaya al.",
+      "Kapağı kapatıp orta ateşte suyunu salana kadar pişir. İki küçük boşluk açıp yumurtaları kır.",
+      "Kapağı yeniden kapat. Beyaz ve sarılar tamamen pişince dilersen tuzla karabiber serp."
+    ]
+  },
+  {
+    "title": "Kaşarlı lavaş tostu",
+    "category": "Pratik",
+    "summary": "Lavaşın arasına eriyen kaşar ve ince domates dilimleri.",
+    "prep_minutes": 3,
+    "cook_minutes": 5,
+    "servings": 1,
+    "difficulty": "easy",
+    "cost_per_serving": "28.00",
+    "is_student": true,
+    "burners_required": 0,
+    "equipment": [
+      "Tost makinesi"
+    ],
+    "ingredients": [
+      {
+        "name": "Lavaş",
+        "amount": "1 adet",
+        "optional": false
+      },
+      {
+        "name": "Kaşar peyniri",
+        "amount": "2 dilim",
+        "optional": false
+      },
+      {
+        "name": "Domates",
+        "amount": "yarım adet",
+        "optional": false
+      },
+      {
+        "name": "Kekik",
+        "amount": "1 tutam",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Makineyi ısıt. Domatesi ince dilimleyip suyunu süzdür.",
+      "Lavaşın yarısına peynir ve domatesi yerleştir. İstersen kekik serp ve diğer yarısını kapat.",
+      "Tost makinesinde dışı hafifçe kızarana kadar pişir."
+    ]
+  },
+  {
+    "title": "Sarımsaklı yoğurtlu kabak",
+    "category": "Pratik",
+    "summary": "Kısa süre sotelenmiş kabak şeritleri üzerinde sarımsaklı sos.",
+    "prep_minutes": 5,
+    "cook_minutes": 8,
+    "servings": 2,
+    "difficulty": "easy",
+    "cost_per_serving": "19.00",
+    "is_student": false,
+    "burners_required": 1,
+    "equipment": [
+      "Tava"
+    ],
+    "ingredients": [
+      {
+        "name": "Kabak",
+        "amount": "2 adet",
+        "optional": false
+      },
+      {
+        "name": "Yoğurt",
+        "amount": "5 yemek kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Sarımsak",
+        "amount": "1 diş",
+        "optional": false
+      },
+      {
+        "name": "Zeytinyağı",
+        "amount": "1 yemek kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Dereotu",
+        "amount": "3 dal",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Kabakları ince yarım ay şeklinde dilimle.",
+      "Geniş tavada yağı ısıt. Kabakları hafifçe renk alana kadar 8 dakika çevirip tabağa yay.",
+      "Sarımsağı ezip yoğurda kat. Kabaklar ılıyınca üzerine gezdir, dilersen dereotu ekle."
+    ]
+  },
+  {
+    "title": "Peynirli soğuk sandviç",
+    "category": "Pratik",
+    "summary": "Domates, salatalık ve beyaz peynirle çantaya uygun bir sandviç.",
+    "prep_minutes": 5,
+    "cook_minutes": 0,
+    "servings": 1,
+    "difficulty": "easy",
+    "cost_per_serving": "24.00",
+    "is_student": true,
+    "burners_required": 0,
+    "equipment": [],
+    "ingredients": [
+      {
+        "name": "Ekmek",
+        "amount": "2 dilim",
+        "optional": false
+      },
+      {
+        "name": "Beyaz peynir",
+        "amount": "50 g",
+        "optional": false
+      },
+      {
+        "name": "Salatalık",
+        "amount": "yarım adet",
+        "optional": false
+      },
+      {
+        "name": "Domates",
+        "amount": "yarım adet",
+        "optional": false
+      },
+      {
+        "name": "Marul",
+        "amount": "1 yaprak",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Salatalık ve domatesi ince dilimle. Domatesin fazla suyunu al.",
+      "Peyniri ekmeğin bir dilimine yay ve üzerine sebzeleri diz.",
+      "Dilersen marul koy. Diğer dilimle kapatıp ortadan ikiye kes."
+    ]
+  },
+  {
+    "title": "Tavada tarçınlı elma",
+    "category": "Tatlı",
+    "summary": "Elmanın kendi suyunda yumuşadığı, cevizle tamamlanan sıcak tatlı.",
+    "prep_minutes": 4,
+    "cook_minutes": 8,
+    "servings": 1,
+    "difficulty": "easy",
+    "cost_per_serving": "16.00",
+    "is_student": true,
+    "burners_required": 1,
+    "equipment": [
+      "Tava"
+    ],
+    "ingredients": [
+      {
+        "name": "Elma",
+        "amount": "1 adet",
+        "optional": false
+      },
+      {
+        "name": "Tarçın",
+        "amount": "yarım çay kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Su",
+        "amount": "2 yemek kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Ceviz",
+        "amount": "1 yemek kaşığı",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Elmanın çekirdeklerini çıkar ve ince dilimler kes.",
+      "Dilimleri suyla tavaya alıp kapağı kapalı olarak kısık ateşte yumuşat.",
+      "Tarçınla karıştırıp bir dakika daha çevir. Dilersen cevizle servis et."
+    ]
+  },
+  {
+    "title": "Kakaolu muz topları",
+    "category": "Tatlı",
+    "summary": "Bisküvi ve olgun muzla pişirmeden yapılan lokmalık tatlı.",
+    "prep_minutes": 10,
+    "cook_minutes": 0,
+    "servings": 2,
+    "difficulty": "easy",
+    "cost_per_serving": "17.00",
+    "is_student": true,
+    "burners_required": 0,
+    "equipment": [],
+    "ingredients": [
+      {
+        "name": "Muz",
+        "amount": "1 adet",
+        "optional": false
+      },
+      {
+        "name": "Petibör bisküvi",
+        "amount": "10 adet",
+        "optional": false
+      },
+      {
+        "name": "Kakao",
+        "amount": "1 yemek kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Hindistan cevizi",
+        "amount": "2 yemek kaşığı",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Bisküvileri ince kırıntılar haline getir. Muzu ayrı bir kasede ez.",
+      "Kakao ve bisküvi kırıntılarını azar azar muza yedir. Ele yapışmayan bir kıvam elde et.",
+      "Küçük toplar yuvarla ve dilersen Hindistan cevizine bula."
+    ]
+  },
+  {
+    "title": "Sütlü irmik tatlısı",
+    "category": "Tatlı",
+    "summary": "Tencerede koyulaşan, kaselere paylaştırılan sütlü tatlı.",
+    "prep_minutes": 5,
+    "cook_minutes": 12,
+    "servings": 4,
+    "difficulty": "easy",
+    "cost_per_serving": "16.00",
+    "is_student": true,
+    "burners_required": 1,
+    "equipment": [
+      "Tencere"
+    ],
+    "ingredients": [
+      {
+        "name": "Süt",
+        "amount": "3 su bardağı",
+        "optional": false
+      },
+      {
+        "name": "İrmik",
+        "amount": "5 yemek kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Toz şeker",
+        "amount": "4 yemek kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Tarçın",
+        "amount": "1 çay kaşığı",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Soğuk süt, irmik ve şekeri tencerede karıştır.",
+      "Orta ateşte sürekli karıştırarak koyulaştır. Kaynayınca kısık ateşte 2 dakika daha pişir.",
+      "Kaselere eşit paylaştır ve ılık servis et. Dilersen üzerine tarçın serp."
+    ]
+  },
+  {
+    "title": "Kakaolu puding",
+    "category": "Tatlı",
+    "summary": "Kakao ve nişastayla hazırlanan pürüzsüz ev pudingi.",
+    "prep_minutes": 4,
+    "cook_minutes": 10,
+    "servings": 3,
+    "difficulty": "easy",
+    "cost_per_serving": "19.00",
+    "is_student": true,
+    "burners_required": 1,
+    "equipment": [
+      "Tencere"
+    ],
+    "ingredients": [
+      {
+        "name": "Süt",
+        "amount": "2,5 su bardağı",
+        "optional": false
+      },
+      {
+        "name": "Kakao",
+        "amount": "2 yemek kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Mısır nişastası",
+        "amount": "2 yemek kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Toz şeker",
+        "amount": "3 yemek kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Bitter çikolata",
+        "amount": "20 g",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Kakao, nişasta ve şekeri kuru halde karıştır. Soğuk sütü yavaşça ekleyip topakları aç.",
+      "Orta ateşte dibini sıyırarak karıştır. Kaynayıp kıvam alınca bir dakika daha pişir.",
+      "Ocaktan al ve dilersen çikolatayı içinde erit. Kaselere paylaştırıp ılık olarak sun."
+    ]
+  },
+  {
+    "title": "Fırında tahinli muz",
+    "category": "Tatlı",
+    "summary": "Yumuşayan muz dilimlerini tahin ve cevizle birleştiren sıcak tatlı.",
+    "prep_minutes": 5,
+    "cook_minutes": 12,
+    "servings": 2,
+    "difficulty": "easy",
+    "cost_per_serving": "30.00",
+    "is_student": false,
+    "burners_required": 0,
+    "equipment": [
+      "Fırın",
+      "Fırın kabı"
+    ],
+    "ingredients": [
+      {
+        "name": "Muz",
+        "amount": "2 adet",
+        "optional": false
+      },
+      {
+        "name": "Tahin",
+        "amount": "2 yemek kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Ceviz",
+        "amount": "2 yemek kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Tarçın",
+        "amount": "1 tutam",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Fırını 180 °C'ye ayarla. Muzları soyup uzunlamasına ikiye kes.",
+      "Fırın kabına yerleştirip üzerlerine tahin gezdir. İri kırdığın cevizi paylaştır.",
+      "Muzlar yumuşayana kadar 10–12 dakika pişir. Dilersen tarçın serp."
+    ]
+  },
+  {
+    "title": "İrmik helvası",
+    "category": "Tatlı",
+    "summary": "Tereyağında kavrulan irmiği sütle yumuşatan küçük porsiyonlu helva.",
+    "prep_minutes": 8,
+    "cook_minutes": 22,
+    "servings": 4,
+    "difficulty": "medium",
+    "cost_per_serving": "21.00",
+    "is_student": false,
+    "burners_required": 1,
+    "equipment": [
+      "Tencere"
+    ],
+    "ingredients": [
+      {
+        "name": "İrmik",
+        "amount": "1 su bardağı",
+        "optional": false
+      },
+      {
+        "name": "Tereyağı",
+        "amount": "2 yemek kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Süt",
+        "amount": "1,5 su bardağı",
+        "optional": false
+      },
+      {
+        "name": "Toz şeker",
+        "amount": "yarım su bardağı",
+        "optional": false
+      },
+      {
+        "name": "Ceviz",
+        "amount": "2 yemek kaşığı",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Süt ve şekeri bir kasede karıştır. Tereyağını geniş bir tencerede erit.",
+      "İrmiği ekleyip kısık ateşte rengi koyulaşana kadar karıştırarak kavur.",
+      "Ocağı kapatıp biraz bekle. Sıçramaya dikkat ederek sütlü karışımı azar azar ilave et.",
+      "Kısık ateşte sütü çekene kadar karıştır. Kapağı kapalı olarak 5 dakika dinlendir ve dilersen ceviz ekle."
+    ]
+  },
+  {
+    "title": "Tahin pekmezli yoğurt",
+    "category": "Tatlı",
+    "summary": "Soğuk yoğurt üzerinde iki renkli tahin ve pekmez sosu.",
+    "prep_minutes": 3,
+    "cook_minutes": 0,
+    "servings": 1,
+    "difficulty": "easy",
+    "cost_per_serving": "18.00",
+    "is_student": true,
+    "burners_required": 0,
+    "equipment": [],
+    "ingredients": [
+      {
+        "name": "Yoğurt",
+        "amount": "5 yemek kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Tahin",
+        "amount": "1 tatlı kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Üzüm pekmezi",
+        "amount": "1 tatlı kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Ceviz",
+        "amount": "1 yemek kaşığı",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Yoğurdu kasede çırpıp yüzeyini düzleştir.",
+      "Tahin ve pekmezi ayrı şeritler halinde üzerinde gezdir.",
+      "Kaşığın ucuyla hafifçe dalga şekli ver ve dilersen cevizle tamamla."
+    ]
+  },
+  {
+    "title": "Cacık",
+    "category": "Atıştırmalık",
+    "summary": "Soğuk yoğurt, salatalık ve kuru naneyle hızlı bir ara öğün.",
+    "prep_minutes": 5,
+    "cook_minutes": 0,
+    "servings": 2,
+    "difficulty": "easy",
+    "cost_per_serving": "13.00",
+    "is_student": true,
+    "burners_required": 0,
+    "equipment": [],
+    "ingredients": [
+      {
+        "name": "Yoğurt",
+        "amount": "1 su bardağı",
+        "optional": false
+      },
+      {
+        "name": "Salatalık",
+        "amount": "1 adet",
+        "optional": false
+      },
+      {
+        "name": "Su",
+        "amount": "yarım su bardağı",
+        "optional": false
+      },
+      {
+        "name": "Nane",
+        "amount": "1 çay kaşığı",
+        "optional": true
+      },
+      {
+        "name": "Sarımsak",
+        "amount": "1 diş",
+        "optional": true
+      },
+      {
+        "name": "Tuz",
+        "amount": "1 tutam",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Salatalığı çok küçük küplere kes. Dilersen sarımsağı ez.",
+      "Yoğurdu çırp ve suyu azar azar ekleyerek aç.",
+      "Salatalığı ekle. İstersen sarımsak, tuz ve naneyle karıştırıp soğuk servis et."
+    ]
+  },
+  {
+    "title": "Yoğurtlu muz içeceği",
+    "category": "Atıştırmalık",
+    "summary": "Blenderda köpürtülmüş, süt ve muzlu soğuk içecek.",
+    "prep_minutes": 4,
+    "cook_minutes": 0,
+    "servings": 2,
+    "difficulty": "easy",
+    "cost_per_serving": "22.00",
+    "is_student": false,
+    "burners_required": 0,
+    "equipment": [
+      "Blender"
+    ],
+    "ingredients": [
+      {
+        "name": "Muz",
+        "amount": "1 adet",
+        "optional": false
+      },
+      {
+        "name": "Yoğurt",
+        "amount": "4 yemek kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Süt",
+        "amount": "1 su bardağı",
+        "optional": false
+      },
+      {
+        "name": "Tarçın",
+        "amount": "1 tutam",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Muzu soyup parçalara ayır ve blender haznesine koy.",
+      "Yoğurt ve sütü ekleyip kapağı kapat. Pürüzsüzleşene kadar çalıştır.",
+      "Bardaklara paylaştır ve dilersen tarçın serp."
+    ]
+  },
+  {
+    "title": "Baharatlı çıtır nohut",
+    "category": "Atıştırmalık",
+    "summary": "Fırında dışı hafifçe kıtırlaşan kimyonlu nohut.",
+    "prep_minutes": 5,
+    "cook_minutes": 25,
+    "servings": 2,
+    "difficulty": "easy",
+    "cost_per_serving": "16.00",
+    "is_student": false,
+    "burners_required": 0,
+    "equipment": [
+      "Fırın",
+      "Fırın tepsisi"
+    ],
+    "ingredients": [
+      {
+        "name": "Haşlanmış nohut",
+        "amount": "1,5 su bardağı",
+        "optional": false
+      },
+      {
+        "name": "Zeytinyağı",
+        "amount": "1 yemek kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Kimyon",
+        "amount": "yarım çay kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Pul biber",
+        "amount": "yarım çay kaşığı",
+        "optional": true
+      },
+      {
+        "name": "Tuz",
+        "amount": "1 tutam",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Fırını 200 °C'ye ısıt. Nohudu süzüp iyice kurula.",
+      "Yağ ve kimyonla karıştır. Dilersen pul biber ve tuz ekleyip tepsiye tek kat yay.",
+      "Yaklaşık 25 dakika fırınla. Yarı sürede tepsiyi sallayıp taneleri çevir."
+    ]
+  },
+  {
+    "title": "Tavada kruton",
+    "category": "Atıştırmalık",
+    "summary": "Bayatlamış ekmek dilimlerini kekikle kıtır lokmalara dönüştür.",
+    "prep_minutes": 3,
+    "cook_minutes": 6,
+    "servings": 2,
+    "difficulty": "easy",
+    "cost_per_serving": "8.00",
+    "is_student": true,
+    "burners_required": 1,
+    "equipment": [
+      "Tava"
+    ],
+    "ingredients": [
+      {
+        "name": "Ekmek",
+        "amount": "3 dilim",
+        "optional": false
+      },
+      {
+        "name": "Zeytinyağı",
+        "amount": "1 yemek kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Kekik",
+        "amount": "1 çay kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Sarımsak",
+        "amount": "1 diş",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Ekmekleri eşit büyüklükte küçük küplere kes.",
+      "Yağ ve kekikle karıştır. Dilersen ezilmiş sarımsağı kat.",
+      "Geniş tavada orta ateşte çevirerek her tarafını kızart ve tabağa al."
+    ]
+  },
+  {
+    "title": "Fıstık ezmeli muzlu ekmek",
+    "category": "Atıştırmalık",
+    "summary": "Muz, ekmek ve fıstık ezmesiyle üç malzemeli ara öğün.",
+    "prep_minutes": 3,
+    "cook_minutes": 0,
+    "servings": 1,
+    "difficulty": "easy",
+    "cost_per_serving": "23.00",
+    "is_student": true,
+    "burners_required": 0,
+    "equipment": [],
+    "ingredients": [
+      {
+        "name": "Ekmek",
+        "amount": "1 dilim",
+        "optional": false
+      },
+      {
+        "name": "Fıstık ezmesi",
+        "amount": "1 yemek kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Muz",
+        "amount": "yarım adet",
+        "optional": false
+      },
+      {
+        "name": "Tarçın",
+        "amount": "1 tutam",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Ekmeği bir tabağa koyup üzerine fıstık ezmesini sür.",
+      "Muzu ince halkalar halinde kes.",
+      "Halkaları hafifçe üst üste gelecek biçimde diz ve dilersen tarçınla tamamla."
+    ]
+  },
+  {
+    "title": "Patatesli kaşarlı tava",
+    "category": "Atıştırmalık",
+    "summary": "Rendelenmiş patatesin arasında uzayan kaşar peyniri.",
+    "prep_minutes": 6,
+    "cook_minutes": 14,
+    "servings": 2,
+    "difficulty": "medium",
+    "cost_per_serving": "23.00",
+    "is_student": true,
+    "burners_required": 1,
+    "equipment": [
+      "Tava",
+      "Rende"
+    ],
+    "ingredients": [
+      {
+        "name": "Patates",
+        "amount": "2 adet",
+        "optional": false
+      },
+      {
+        "name": "Kaşar peyniri",
+        "amount": "60 g",
+        "optional": false
+      },
+      {
+        "name": "Sıvı yağ",
+        "amount": "1 yemek kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Tuz",
+        "amount": "1 tutam",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Patatesleri rendeleyip fazla suyunu sık. Kaşarı ayrı bir kapta rendele.",
+      "Yağladığın tavaya patatesin yarısını ince yay, kaşarı ortaya koy ve kalan patatesi üzerine bastır. Dilersen tuz serp.",
+      "Kapağı kapalı olarak orta-kısık ateşte altını kızart. Düz tabak yardımıyla çevirip diğer tarafını pişir.",
+      "Patatesler yumuşayınca dilimleyerek servis et."
+    ]
+  },
+  {
+    "title": "Limonlu humus",
+    "category": "Atıştırmalık",
+    "summary": "Tahin, limon ve haşlanmış nohutla pürüzsüz bir dip sos.",
+    "prep_minutes": 8,
+    "cook_minutes": 0,
+    "servings": 3,
+    "difficulty": "easy",
+    "cost_per_serving": "22.00",
+    "is_student": false,
+    "burners_required": 0,
+    "equipment": [
+      "Blender"
+    ],
+    "ingredients": [
+      {
+        "name": "Haşlanmış nohut",
+        "amount": "1,5 su bardağı",
+        "optional": false
+      },
+      {
+        "name": "Tahin",
+        "amount": "2 yemek kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Limon",
+        "amount": "1 adet",
+        "optional": false
+      },
+      {
+        "name": "Sarımsak",
+        "amount": "1 diş",
+        "optional": false
+      },
+      {
+        "name": "Su",
+        "amount": "3 yemek kaşığı",
+        "optional": false
+      },
+      {
+        "name": "Kimyon",
+        "amount": "1 tutam",
+        "optional": true
+      },
+      {
+        "name": "Zeytinyağı",
+        "amount": "1 tatlı kaşığı",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Süzülmüş nohudu tahin, sıkılmış limon suyu ve sarımsakla blendera al.",
+      "Suyu azar azar ekleyip krema kıvamına gelene kadar çek.",
+      "Tabağa yayıp ortasını kaşıkla çukurlaştır. Dilersen kimyon ve zeytinyağı gezdir."
+    ]
+  }
+]

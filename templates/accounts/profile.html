@@ -1,0 +1,54 @@
+{% extends "recipes/base.html" %}
+{% block title %}Profilim · Ne Pişirsem?{% endblock %}
+{% block content %}
+<section class="profile-block" aria-label="Profilim">
+  <div class="identity">
+    <span class="avatar" aria-hidden="true">{{ user.first_name|default:user.username|slice:":1"|upper }}</span>
+    <div class="personal">
+      <h1>{{ user.get_full_name|default:user.username }}</h1>
+      {% if user.get_full_name %}<p class="handle">@{{ user.username }}</p>{% endif %}
+      <p class="join-date">Üyelik tarihi {{ user.date_joined|date:"j F Y" }}</p>
+    </div>
+  </div>
+  <div class="profile-actions">
+    <a class="thin-btn" href="{% url 'accounts:edit' %}">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m16 4 4 4M4 20l5-1L21 7a2 2 0 0 0 0-3l-1-1a2 2 0 0 0-3 0L5 15z"/></svg>Profili düzenle
+    </a>
+    <form method="post" action="{% url 'accounts:logout' %}">
+      {% csrf_token %}
+      <button type="submit" class="sign-out"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 4H4v16h6M10 12h11m-5-5 5 5-5 5"/></svg>Çıkış yap</button>
+    </form>
+  </div>
+</section>
+<nav class="profile-tabs" aria-label="Tarif listelerim">
+  <a href="{% url 'accounts:profile' %}" {% if not showing_saved %}aria-current="page"{% endif %}>{% include "social/icon.html" with icon="book" %}Tariflerim <span {% if not showing_saved %}class="count"{% endif %}>{{ own_count }}{% if not showing_saved %} tarif{% endif %}</span></a>
+  <a href="{% url 'accounts:profile' %}?bolum=favoriler" {% if showing_saved %}aria-current="page"{% endif %}>{% include "social/icon.html" with icon="heart" %}Favorilerim <span {% if showing_saved %}class="count"{% endif %}>{{ saved_count }}{% if showing_saved %} tarif{% endif %}</span></a>
+</nav>
+{% if showing_saved %}
+  {% include "social/saved.html" %}
+{% else %}
+<section class="mine" aria-label="Tariflerim">
+  {% if recipes %}
+    <div class="mine-new"><a href="{% url 'recipes:create' %}" class="primary">+ Tarif paylaş</a></div>
+    <div class="cards">
+      {% for recipe in recipes %}
+        <div class="my-card">
+          {% include "recipes/card.html" %}
+          <div class="my-actions">
+            <a href="{% url 'recipes:edit' recipe.pk %}">Düzenle</a>
+            <a class="remove-link" href="{% url 'recipes:remove' recipe.pk %}">Sil</a>
+          </div>
+        </div>
+      {% endfor %}
+    </div>
+  {% else %}
+    <div class="nothing-yet">
+      <svg class="icon"><use href="#ic-cloche"/></svg>
+      <h3>Henüz tarif paylaşmadın.</h3>
+      <p>Paylaştığın tarifler burada görünecek.</p>
+      <a class="primary" href="{% url 'recipes:create' %}">İlk tarifini paylaş <svg class="icon"><use href="#ic-arrow"/></svg></a>
+    </div>
+  {% endif %}
+</section>
+{% endif %}
+{% endblock %}

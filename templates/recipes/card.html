@@ -1,0 +1,17 @@
+<a class="card" href="{% url 'recipes:detail' recipe.pk %}" {% if searchable %}
+   data-name="{{ recipe.title }}" data-category="{{ recipe.category.name }}" data-minutes="{{ recipe.total_minutes }}"
+   data-cost="{{ recipe.cost_per_serving|default_if_none:'' }}" data-burners="{{ recipe.burners_required }}" data-level="{{ recipe.difficulty }}"
+   data-student="{{ recipe.is_student|yesno:'1,0' }}" data-food="{% for food in recipe.ingredients.all %}{{ food.name }}|{% endfor %}"{% endif %}>
+  <div class="card-image">
+    <img src="{{ recipe.cover }}" alt="" {% if forloop.counter > 4 %}loading="lazy"{% endif %} width="480" height="340">
+    <span class="duration"><svg class="icon"><use href="#ic-time"/></svg>{{ recipe.total_minutes }} dk</span>
+  </div>
+  <div class="card-body">
+    <h3>{{ recipe.title }}</h3>
+    <div class="card-meta">
+      <span><svg class="icon"><use href="#ic-skill"/></svg>{{ recipe.get_difficulty_display }}</span>
+      <span><svg class="icon"><use href="#ic-users"/></svg>{{ recipe.servings }} kişilik</span>
+      {% if searchable and recipe.cost_per_serving != None %}<b class="portion-price" title="Tahmini porsiyon maliyeti" {% if page != "students" %}hidden{% endif %}>~{{ recipe.cost_per_serving|floatformat:"-2" }} ₺</b>{% endif %}
+    </div>
+  </div>
+</a>

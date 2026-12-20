@@ -1,0 +1,98 @@
+{% extends "recipes/base.html" %}
+{% load static %}
+{% block title %}{% if editing %}Tarifini düzenle{% else %}Tarif paylaş{% endif %} · Ne Pişirsem?{% endblock %}
+{% block content %}
+<script src="{% static 'js/tarif.js' %}" defer></script>
+<form id="recipe-editor" enctype="multipart/form-data" method="post">
+  {% csrf_token %}
+  <header class="editor-heading">
+    <h1>{% if editing %}Tarifini <em>düzenle</em>{% else %}Tarif <em>paylaş</em>{% endif %}</h1>
+    <a class="back" href="{% url 'accounts:profile' %}"><svg class="icon"><use href="#ic-back"/></svg>Tariflerim</a>
+  </header>
+  {% if failed %}
+    <div class="editor-alert" role="alert">
+      <strong>Tarif kaydedilmedi.</strong> İşaretli alanları kontrol et.
+      {% if had_upload %}Fotoğrafı tekrar seçmen gerekiyor.{% endif %}
+      {{ form.non_field_errors }}
+    </div>
+  {% endif %}
+  <div class="editor-layout">
+    <div class="editor-column">
+      <section class="edit-panel">
+        <h2>Tarif bilgileri</h2>
+        <div class="editor-grid">
+          <div class="editor-wide">{% include 'recipes/field.html' with field=form.title %}</div>
+          {% include 'recipes/field.html' with field=form.category %}
+          {% include 'recipes/field.html' with field=form.difficulty %}
+          <div class="editor-wide">{% include 'recipes/field.html' with field=form.summary optional=True %}</div>
+          <div class="editor-wide durations">
+            {% include 'recipes/field.html' with field=form.prep_minutes %}
+            {% include 'recipes/field.html' with field=form.cook_minutes %}
+            {% include 'recipes/field.html' with field=form.servings %}
+          </div>
+        </div>
+        <div class="editor-total"><svg class="icon"><use href="#ic-time"/></svg>Toplam süre <output for="id_prep_minutes id_cook_minutes" id="total">—</output></div>
+      </section>
+
+      <section class="edit-panel" data-list="foods">
+        <h2>Malzemeler</h2>
+        <p class="editor-note">Listeden seç veya yeni bir malzeme yaz. Her malzemeyi ayrı satıra ekle.</p>
+        <datalist id="food-list">{% for name in food_names %}<option value="{{ name }}"></option>{% endfor %}</datalist>
+        {{ ingredients.management_form }}{{ ingredients.non_form_errors }}
+        <div class="line-list">{% for row in ingredients %}{% include "recipes/food_row.html" %}{% endfor %}</div>
+        <template>{% include "recipes/food_row.html" with row=ingredients.empty_form %}</template>
+        <button type="button" class="add-line" data-add><span aria-hidden="true">+</span> Malzeme ekle</button>
+      </section>
+
+      <section class="edit-panel" data-list="steps">
+        <h2>Nasıl yapılır?</h2>
+        <p class="editor-note">Her aşamayı sırayla yaz. Oklarla yerlerini değiştirebilirsin.</p>
+        {{ steps.management_form }}{{ steps.non_form_errors }}
+        <div class="line-list">{% for row in steps %}{% include "recipes/step_row.html" %}{% endfor %}</div>
+        <template>{% include "recipes/step_row.html" with row=steps.empty_form %}</template>
+        <button type="button" class="add-line" data-add><span aria-hidden="true">+</span> Adım ekle</button>
+      </section>
+    </div>
+    <div class="editor-column">
+      <section class="edit-panel photo-panel">
+        <h2>Yemeğin fotoğrafı</h2>
+        <label class="photo-box" for="{{ form.upload.id_for_label }}">
+          {{ form.upload }}
+          <img id="photo-preview" {% if item.photo %}src="{{ item.photo.url }}"{% else %}hidden{% endif %} alt="Seçilen yemek fotoğrafı">
+          <span class="photo-placeholder">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6l2-3h4l2 3h3a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3Z"/><circle cx="12" cy="13" r="4"/><path d="M18 9h.5"/></svg>
+            <strong>Fotoğraf seç</strong>
+            <span>veya buraya sürükle</span>
+          </span>
+          <span class="photo-change">Fotoğrafı değiştir</span>
+        </label>
+        {{ form.upload.errors }}
+        <div class="photo-options">
+          <p class="editor-note">İsteğe bağlı · JPG, PNG veya WebP · En fazla 10 MB</p>
+          <button id="photo-reset" class="remove-link" hidden type="button">Seçimi kaldır</button>
+        </div>
+        {% if item.photo %}<label class="editor-check">{{ form.clear_photo }} {{ form.clear_photo.label }}</label>{{ form.clear_photo.errors }}{% endif %}
+      </section>
+      <section class="edit-panel">
+        <h2>Mutfakta gerekenler</h2>
+        <p class="editor-note">Yalnızca bu tarif için gerekli araçları seç.</p>
+        <div class="tool-list" role="group" aria-label="Araç gereçler">
+          {% for option in form.equipment %}<label>{{ option.tag }}<span>{{ option.choice_label }}</span></label>{% endfor %}
+        </div>
+        {{ form.equipment.errors }}
+        {% include 'recipes/field.html' with field=form.burners_required %}
+        <p class="editor-hint">Ocak gerekmiyorsa 0 bırak.</p>
+      </section>
+      <section class="edit-panel">
+        <h2>Bütçe</h2>
+        {% include 'recipes/field.html' with field=form.cost_per_serving optional=True %}
+        <label class="editor-check">{{ form.is_student }} Öğrenci İşi bölümünde göster</label>{{ form.is_student.errors }}
+      </section>
+    </div>
+  </div>
+  <div class="editor-actions">
+    <a href="{% if editing %}{% url 'recipes:detail' item.pk %}{% else %}{% url 'accounts:profile' %}{% endif %}">Vazgeç</a>
+    <button class="primary" type="submit">{% if editing %}Değişiklikleri kaydet{% else %}Tarifi paylaş{% endif %}<svg class="icon"><use href="#ic-arrow"/></svg></button>
+  </div>
+</form>
+{% endblock %}

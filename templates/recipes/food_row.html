@@ -1,0 +1,7 @@
+<div class="input-line food-line">
+  {% include 'recipes/field.html' with field=row.name %}
+  {% include 'recipes/field.html' with field=row.amount %}
+  <label class="editor-check">{{ row.optional }} İsteğe bağlı</label>
+  <button type="button" data-remove aria-label="Malzemeyi kaldır" title="Malzemeyi kaldır"><svg class="icon"><use href="#ic-cross"/></svg></button>
+  {{ row.non_field_errors }}
+</div>

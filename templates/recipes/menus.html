@@ -1,0 +1,32 @@
+{% extends "recipes/base.html" %}
+{% block title %}Ekonomik menüler · Ne Pişirsem?{% endblock %}
+{% block content %}
+<header class="page-title"><h1>Ekonomik <em>menüler</em></h1><p>Aynı alışverişle iki farklı öğün hazırla. Toplamlar tariflerdeki tüm porsiyonları kapsar.</p></header>
+<div class="menu-grid">
+  {% for plan in plans %}
+  <article class="plan">
+    <h2>{{ plan.title }}</h2>
+    <p>{{ plan.description }}</p>
+    <div class="pairs">
+      {% for item in plan.entries %}
+        <a href="{% url 'recipes:detail' item.recipe.pk %}">
+          <img src="{{ item.recipe.cover }}" alt="" loading="lazy">
+          <span><small>{{ item.get_meal_display }} · {{ item.recipe.total_minutes }} dk</small>
+            <strong>{{ item.recipe.title }}</strong>
+            <small>{{ item.recipe.servings }} porsiyon · {% if item.full_cost != None %}~{{ item.full_cost|floatformat:"-2" }} ₺{% else %}Maliyet belirtilmedi{% endif %}</small>
+          </span>
+          <svg class="icon"><use href="#ic-expand"/></svg>
+        </a>
+      {% endfor %}
+    </div>
+    <div class="menu-stat">
+      <div><span>Tahmini toplam</span><strong>{% if plan.summary.total != None %}{{ plan.summary.total|floatformat:"-2" }} ₺{% else %}Bilinmiyor{% endif %}</strong></div>
+      <div><span>Porsiyon</span><strong>{{ plan.summary.portions }}</strong></div>
+      <div><span>Toplam süre</span><strong>{{ plan.summary.minutes }} dk</strong></div>
+    </div>
+    {% include "student/shopping.html" with summary=plan.summary %}
+  </article>
+  {% empty %}<p>Henüz menü eklenmedi.</p>{% endfor %}
+</div>
+<p class="menu-note">Maliyetler tariflere girilmiş tahmini değerlerdir. Süre, yemekler arka arkaya hazırlandığında geçen toplam süredir.</p>
+{% endblock %}

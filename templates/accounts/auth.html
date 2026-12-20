@@ -1,0 +1,36 @@
+{% extends "recipes/base.html" %}
+{% load static %}
+{% block title %}{% if page == 'login' %}Giriş yap{% else %}Üye ol{% endif %} · Ne Pişirsem?{% endblock %}
+{% block content %}
+<div class="auth-layout">
+  {% if feature %}
+    <a class="auth-photo" href="{% url 'recipes:detail' feature.pk %}">
+      <img src="{{ feature.cover }}" alt="">
+      <div class="photo-caption">
+        <span><small><svg class="icon"><use href="#ic-time"/></svg>{{ feature.total_minutes }} dk</small>
+        <strong>{{ feature.title }}</strong></span>
+        <svg class="icon"><use href="#ic-expand"/></svg>
+      </div>
+    </a>
+  {% else %}
+    <div class="auth-photo"><img src="{% static 'images/kapak.svg' %}" alt=""></div>
+  {% endif %}
+  <div class="auth-main">
+    {% if page == 'login' %}
+      <h1>Giriş <em>yap</em></h1>
+      <p class="intro">Hesabın yok mu? <a href="{% url 'accounts:register' %}{% if next %}?next={{ next|urlencode }}{% endif %}">Üye ol</a></p>
+    {% else %}
+      <h1>Üye <em>ol</em></h1>
+      <p class="intro">Zaten üye misin? <a href="{% url 'accounts:login' %}{% if next %}?next={{ next|urlencode }}{% endif %}">Giriş yap</a></p>
+    {% endif %}
+    <form method="post" class="account-form">
+      {% csrf_token %}
+      {% if next %}<input type="hidden" name="next" value="{{ next }}">{% endif %}
+      {% include "accounts/fields.html" %}
+      <button class="primary" type="submit">{% if page == 'login' %}Giriş yap{% else %}Hesap oluştur{% endif %} <svg class="icon"><use href="#ic-arrow"/></svg></button>
+    </form>
+    <a class="as-guest" href="{% url 'recipes:home' %}">Misafir olarak devam et</a>
+  </div>
+</div>
+<script src="{% static 'js/hesap.js' %}" defer></script>
+{% endblock %}

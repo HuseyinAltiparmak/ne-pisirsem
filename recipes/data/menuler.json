@@ -1,0 +1,86 @@
+[
+  {
+    "title": "Ocaksız nohut menüsü",
+    "description": "Bir buçuk su bardağı haşlanmış nohudun bir bardağını öğlen salatada, kalanını akşam dürümde kullan. İki öğün için de yoğurt ve salatalık yeterli, akşam yalnızca lavaş ekle.",
+    "items": [
+      {
+        "meal": "lunch",
+        "recipe": "Yoğurtlu nohut salatası"
+      },
+      {
+        "meal": "dinner",
+        "recipe": "Nohutlu dürüm"
+      }
+    ]
+  },
+  {
+    "title": "Bir peynirle iki sıcak öğün",
+    "description": "Kaşarın iki dilimini sabah tost için kullan. Kalan 30 gramı akşam mikrodalgada pişen patatese ekle. Her iki tarif de ocaksız hazırlanır.",
+    "items": [
+      {
+        "meal": "breakfast",
+        "recipe": "Kaşarlı tost"
+      },
+      {
+        "meal": "dinner",
+        "recipe": "Mikrodalgada kumpir"
+      }
+    ]
+  },
+  {
+    "title": "Muzlu kahvaltı ve ders arası",
+    "description": "Bir muzu sabah yulaf kasesine ayır. Ara öğün için yarım muz, bir dilim ekmek ve fıstık ezmesi kullan. İki öğün de pişirme gerektirmez.",
+    "items": [
+      {
+        "meal": "breakfast",
+        "recipe": "Muzlu yulaf kasesi"
+      },
+      {
+        "meal": "snack",
+        "recipe": "Fıstık ezmeli muzlu ekmek"
+      }
+    ]
+  },
+  {
+    "title": "Beyaz peynirle iki öğün",
+    "description": "100 gram beyaz peynirin 40 gramını omlete, 60 gramını akşam erişteye ayır. Erişte iki porsiyon çıkar.",
+    "items": [
+      {
+        "meal": "breakfast",
+        "recipe": "Beyaz peynirli omlet"
+      },
+      {
+        "meal": "dinner",
+        "recipe": "Peynirli erişte"
+      }
+    ]
+  },
+  {
+    "title": "Yoğurtla iki tarif",
+    "description": "İki su bardağı yoğurdun yarısıyla öğlen yemeğinin yanına cacık hazırla. Kalanını akşam sarımsaklı makarna sosunda kullan. Her tarif iki kişiliktir.",
+    "items": [
+      {
+        "meal": "lunch",
+        "recipe": "Cacık"
+      },
+      {
+        "meal": "dinner",
+        "recipe": "Yoğurtlu makarna"
+      }
+    ]
+  },
+  {
+    "title": "Üç domatesle bir gün",
+    "description": "Bir domatesi sabah peynirli ekmeğin üzerine dilimle. Kalan ikisini akşam tavada yumurtayla pişir. İki öğün için tek tava yeterli.",
+    "items": [
+      {
+        "meal": "breakfast",
+        "recipe": "Domatesli peynirli ekmek"
+      },
+      {
+        "meal": "dinner",
+        "recipe": "Tavada domatesli yumurta"
+      }
+    ]
+  }
+]
