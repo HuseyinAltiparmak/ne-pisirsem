@@ -1,0 +1,14 @@
+.archive-source{display:inline-block;margin-top:14px;color:var(--muted);font-size:13px;text-decoration:underline;text-underline-offset:3px}
+.archive-source:hover{color:var(--deep)}
+.categories:has([data-category="İçecek"]){gap:7px}
+.categories:has([data-category="İçecek"]) button{gap:6px;padding-inline:11px;font-size:13px}
+@media(min-width:760px) and (max-width:1250px){
+ .categories:has([data-category="İçecek"]){flex-wrap:wrap;justify-content:flex-start}
+ .categories:has([data-category="İçecek"]) button{flex:1 0 14.5%;min-width:max-content;padding-inline:9px}
+}
+@media(max-width:759px){
+ .categories:has([data-category="İçecek"]) button{padding-inline:14px;font-size:14px}
+}
+@media(min-width:1251px){
+ .categories:has([data-category="İçecek"]) button{padding-inline:8px}
+}

@@ -1,0 +1,171 @@
+/* Bütçe filtresi */
+.budget-field{margin:17px 0 20px;font-size:15px;font-weight:700}
+.budget-input,.budget-presets,.menu-stat,.shop-actions,.shopping summary,.shop-row,.portion-row,.portion-control,.method-head,.cook-head,.cook-nav,.step-status,.timer-head,.timer-main,.timer-edit,.timer-edit label,.timer-buttons,.timer h3,.timer-hints,.cook-list summary,.cook-food,.mini-timer{display:flex;align-items:center}
+.budget-input{border:1px solid #e5e1da;border-radius:12px;gap:6px;padding:0 14px;margin-top:6px;font-weight:400}
+.budget-input input{flex:1;min-width:0;background:none;border:none;outline:none;padding:11px 0;font-size:16px}
+.budget-input:focus-within,.timer-edit label:focus-within,.portion-control:focus-within{box-shadow:0 0 0 3px #ffe8d9;border-color:#ec895f}
+.budget-input b{color:var(--muted)}
+.budget-presets{flex-wrap:wrap;gap:6px;margin-top:10px}
+.budget-presets button,.timer-hints button{font-size:13px;font-weight:700;border:1px solid var(--line);border-radius:24px;padding:7px 13px;background:white}
+.budget-presets button:hover,.budget-presets button[aria-pressed=true],.timer-hints button:hover{border-color:#ef966e;background:var(--light);color:var(--deep)}
+.budget-field small{display:block;margin-top:9px;font-size:13px;font-weight:400;color:var(--muted)}
+#filters{max-height:92dvh;overscroll-behavior:contain}
+#filters .dialog-head{margin-bottom:18px}
+#filters .dialog-foot{gap:10px}
+#filters .dialog-foot .primary{white-space:nowrap}
+#results .card-meta{flex-wrap:wrap}
+#results .card-meta .portion-price{font-size:13px}
+
+/* Ekonomik menüler */
+.menu-grid{align-items:start}
+.plan{min-width:0;overflow-wrap:anywhere}
+.plan .pairs{margin:0}
+.plan .pairs a>span{min-width:0}
+.plan .pairs strong{display:block;line-height:1.27;margin:3px 0}
+.plan .pairs img{flex:none}
+.menu-stat{border-radius:16px;padding:16px 18px;background:#faf5ee;margin:22px 0 13px;gap:12px;justify-content:space-between;flex-wrap:wrap}
+.menu-stat span,.menu-stat strong{display:block}
+.menu-stat span{font-size:13px;color:var(--muted)}
+.menu-stat strong{font-size:19px;letter-spacing:-.04em;font-weight:bold;line-height:1.32;margin-top:2px}
+.menu-stat div:first-child strong{color:var(--deep)}
+.shopping summary,.cook-list summary{gap:9px;list-style:none;cursor:pointer;font-weight:700}
+.shopping summary::-webkit-details-marker,.cook-list summary::-webkit-details-marker{display:none}
+.shopping summary{color:var(--deep);font-size:15px;min-height:44px}
+.shopping summary .icon:last-child,.cook-list summary .icon{margin-left:auto;width:18px;height:18px}
+.shopping[open] summary .icon:last-child,.cook-list[open] summary .icon{transform:rotate(180deg)}
+.shop-count{background:var(--light);padding:3px 9px;border-radius:19px;font-size:12px}
+.shop-count:empty,.shop-status:empty{display:none}
+.shop-hint,.menu-note,.shop-status{font-size:14px;color:var(--muted)}
+.menu-note{margin-top:20px}
+.shop-hint{margin:6px 0 12px}
+.shop-row,.cook-food{font-size:15px;gap:10px;padding:12px 0;border-top:1px solid var(--line);cursor:pointer}
+.shop-row b,.cook-food b{margin-left:auto;max-width:52%;text-align:right;font-size:14px}
+.shop-row small,.cook-food small{display:block;color:var(--muted);font-size:13px}
+.shop-row:has(input:checked),.cook-food:has(input:checked){color:#76736e;text-decoration:line-through}
+.shop-actions{gap:16px;justify-content:flex-end;margin-top:13px;flex-wrap:wrap}
+.shop-actions button{font-weight:700;font-size:14px}
+.shop-copy{background:#ffefe4;border:1px solid #f6d2bb;color:var(--deep)}
+.shop-actions button:disabled,.cook-nav button:disabled{opacity:.5;cursor:default;transform:none}
+.shop-status{color:#216241;margin-top:12px;text-align:right}
+.shop-box textarea{width:100%;resize:vertical;padding:10px;border:1px solid var(--line);border-radius:10px;min-height:108px;margin-top:10px;font:14px/1.4 DM,Arial,sans-serif}
+
+/* Porsiyon ve tarif detayları */
+#portion-form{background:#f9f4ed;border-radius:18px;padding:17px 20px;margin:0 0 10px}
+.portion-row,.method-head,.cook-nav,.timer-head,.timer-main{justify-content:space-between;gap:12px}
+.portion-row{font-size:15px;font-weight:700}
+.portion-control{border:1px solid var(--line);border-radius:26px;background:white;padding:3px;gap:3px}
+.portion-control button{width:34px;height:34px;background:var(--light);color:var(--deep);border-radius:100%;font-weight:700;font-size:20px}
+.portion-control button:hover:not(:disabled){color:white;background:var(--brand)}
+.portion-control button:disabled{opacity:.45;cursor:default}
+.portion-control input,.timer-edit input{font-size:17px;text-align:center;appearance:textfield;-moz-appearance:textfield;width:54px;padding:4px 0;background:transparent;border:none;outline:none;font-weight:700}
+.portion-control input::-webkit-inner-spin-button,.timer-edit input::-webkit-inner-spin-button{appearance:none}
+.portion-calc{margin-top:13px;font-size:14px}
+.portion-calc strong{font-size:18px;color:var(--deep);text-align:right}
+#portion-form[aria-busy] .portion-calc{opacity:.55}
+.portion-controls{font-weight:400;font-size:13px;min-height:25px;gap:8px;color:var(--muted);margin-top:3px}
+#portion-reset{font-size:13px;color:var(--deep);font-weight:700;padding:4px 0}
+#portion-info,#portion-error{font-size:13px;margin-top:8px;color:var(--muted)}
+#portion-error{color:#962b18}
+.ingredient b{max-width:52%}
+.ingredient b span{font-weight:400}
+.method-head{flex-wrap:wrap;margin-bottom:24px}
+.instructions .method-head h2{margin:0}
+#cook-open{font-size:15px;padding:11px 18px}
+#cook-open .icon{width:16px;height:16px}
+
+/* Pişirme sırasında tek adım görünümü */
+#cooking{width:min(665px,94vw);background:var(--paper);max-height:93dvh;overscroll-behavior:contain}
+#cooking::backdrop{background:rgba(28,24,20,.65)}
+.cook-body{padding:clamp(20px,3vw,34px);overflow-wrap:anywhere}
+.cook-head{gap:15px}
+.cook-head img{object-fit:cover;border-radius:16px;flex:none}
+.cook-head h2{font-size:clamp(26px,3.3vw,34px);margin-bottom:4px}
+.cook-head span{font-size:14px;color:var(--muted)}
+.cook-head span b{font-weight:400}
+#cook-close{display:grid;place-items:center;background:#f5eee7;border-radius:50%;width:38px;height:38px;flex:none;margin-left:auto}
+#cook-close:hover{background:#fbe5d6}
+.step-status{gap:16px;margin:26px 0 16px;font-size:14px;color:var(--deep);font-weight:700}
+.step-status progress{appearance:none;-webkit-appearance:none;flex:1;min-width:0;display:block;width:1px;height:7px;border:none;background:#ece6df;color:var(--brand);border-radius:10px;overflow:hidden;accent-color:var(--brand)}
+.step-status progress::-webkit-progress-bar{background:#ece6df}
+.step-status progress::-webkit-progress-value{background:var(--brand);border-radius:10px}
+.step-status progress::-moz-progress-bar{background:var(--brand);border-radius:10px}
+.cook-instruction{font-size:clamp(22px,2vw,28px);letter-spacing:-.028em;line-height:1.4;min-height:3em;white-space:pre-line}
+.cook-nav{margin-top:24px}
+.cook-nav .primary{font-size:15px;min-height:45px}
+.cook-nav .thin-btn{border-radius:26px}
+.timer{margin-top:23px;padding:19px 20px;border-radius:19px;background:#f7f1e9;border:1px solid transparent}
+.timer-head,.timer-main,.timer-hints{flex-wrap:wrap}
+.timer-head{gap:8px}
+.timer h3{font-size:19px;gap:7px}
+.timer h3 .icon{color:var(--deep)}
+.timer-hints{gap:6px}
+.timer-hints button{color:var(--deep);border-color:#efc6b3}
+.timer-hints:empty{display:none}
+.timer-main{margin:15px 0 4px}
+.timer-clock{font:700 37px/1.25 DM,Arial,sans-serif;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.timer-edit{gap:8px}
+.timer-edit label{background:white;padding:6px 10px 6px 2px;border:1px solid var(--line);border-radius:12px;font-size:14px;color:var(--muted)}
+.timer-edit input{color:var(--ink);font-size:20px}
+.timer-buttons{gap:8px}
+.timer-buttons button{padding:10px 17px;min-height:42px;border-radius:24px;font-size:14px;font-weight:700}
+#timer-toggle{color:white;background:var(--ink)}
+#timer-toggle:hover{background:var(--deep)}
+#timer-clear{background:#fff;border:1px solid var(--line)}
+.timer-info,.timer-help{font-size:13px;color:var(--muted);margin-top:10px}
+.timer-info{font-weight:700;color:var(--deep)}
+.timer-info:empty{display:none}
+.timer[data-state=done]{border-color:#a5ceb3;background:#e9f6ec}
+.timer[data-state=done] .timer-info{color:#1f643d}
+.cook-list{margin-top:17px}
+.cook-list summary{padding:7px 0;font-size:16px}
+.cook-list summary span{font-size:14px;font-weight:400;color:var(--muted)}
+.mini-timer{position:fixed;bottom:22px;right:clamp(16px,3.5vw,58px);z-index:4;background:var(--ink);color:white;padding:13px 17px;border-radius:32px;gap:8px;box-shadow:0 4px 22px #2f19062e;font-size:16px;font-weight:700;font-variant-numeric:tabular-nums}
+.mini-timer .icon:first-child{color:#ffb78e}
+@media(max-width:975px){
+ .menu-stat{gap:10px;padding:13px}
+ .menu-stat span{font-size:12px}
+ .menu-stat strong{font-size:17px}
+ #portion-form{padding:15px}
+ .portion-control input{width:46px}
+ .portion-control button{width:30px;height:30px}
+}
+@media(max-width:625px){
+ #filters form{padding:22px}
+ .budget-presets button{padding:8px 10px}
+ .method-head{margin-bottom:19px}
+ .instructions .method-head h2{font-size:27px}
+ #cook-open{font-size:14px;padding:10px 14px}
+ .cook-nav .thin-btn,.cook-nav .primary{font-size:14px;padding:10px 14px;gap:6px}
+ .timer{padding:15px}
+ .cook-head img{width:50px;height:50px;border-radius:12px}
+ .cook-head{gap:10px}
+ .timer-main{gap:10px}
+ .timer-buttons{margin-left:auto}
+ .timer-buttons button{padding-inline:15px}
+ .cook-food,.shop-row{font-size:14px}
+ .cook-body{padding:19px 17px}
+ .shop-row b,.cook-food b{font-size:13px;max-width:49%}
+}
+@media(max-width:400px){
+ .method-head{flex-direction:column;align-items:stretch}
+ .timer-buttons{margin-left:0}
+ .cook-nav .icon{display:none}
+ .timer-head h3{font-size:17px}
+ .timer-clock{font-size:32px}
+ .timer-hints button{padding:6px 9px}
+ .menu-stat span{font-size:11px}
+ .menu-stat{padding:12px 10px;gap:6px}
+ .menu-grid .plan{padding:17px}
+ .shop-count{font-size:11px}
+ .shopping summary{font-size:14px;gap:6px}
+ .shop-actions{gap:10px}
+ #filters form{padding:18px}
+ #filters .dialog-foot .primary{padding-inline:14px}
+}
+@media print{
+ #cook-open,#cooking,.mini-timer,.portion-controls,.portion-control button,.shop-actions{display:none!important}
+ #portion-form{border:1px solid #ccc}
+ .menu-grid{display:block}
+ .menu-grid .plan{break-inside:avoid;margin-bottom:14px}
+}
+.shop-optional{display:flex;gap:8px;align-items:center;margin:10px 0 14px;font-size:14px;cursor:pointer}
