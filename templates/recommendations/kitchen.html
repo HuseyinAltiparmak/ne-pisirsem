@@ -1,0 +1,93 @@
+{% extends "recipes/base.html" %}
+{% load static %}
+{% block title %}Elimdekilerle ne pişer? · Ne Pişirsem?{% endblock %}
+{% block content %}
+<script src="{% static 'js/oneriler.js' %}" defer></script>
+<div class="kitchen" id="mutfak">
+  <header class="kitchen-head">
+    <div>
+      <h1>Elimdekilerle <em>ne pişer?</em></h1>
+      <p>Malzemelerini ve mutfakta kullanabileceğin araçları seç. Sana uygun tarifleri bulalım.</p>
+    </div>
+    <details class="kitchen-help">
+      <summary><span aria-hidden="true">?</span> Uyum nasıl hesaplanır?</summary>
+      <div>
+        <p>Uyum, elindeki zorunlu malzeme sayısının tarifteki toplam zorunlu malzeme sayısına oranıdır. Dört malzemeden üçü varsa uyum %75 olur.</p>
+        <p>Miktarlar ve isteğe bağlı malzemeler puanı etkilemez. En az bir zorunlu malzeme eşleşmeli ve en fazla iki malzeme eksik olmalı.</p>
+        <p>Seçili araçlar, ocak ve süre her tarif için yeterli olmalı. İlk sırada tam uyanlar yer alır.</p>
+      </div>
+    </details>
+  </header>
+  {% url 'recipes:recommendations:kitchen' as kitchen_url %}
+  <form action="{{ kitchen_url }}#oneriler" method="get" id="kitchen-form" autocomplete="off">
+    {% if form.errors %}
+      <div class="kitchen-error" id="oneriler" role="alert">
+        {{ form.non_field_errors }}{% for field in form %}{{ field.errors }}{% endfor %}
+      </div>
+    {% endif %}
+    <div class="kitchen-columns">
+      <section class="pantry-panel pantry-foods" aria-labelledby="food-heading">
+        <div class="pantry-title">
+          <h2 id="food-heading"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10h18l-2 10H5L3 10Zm4 0 4-7m6 7-4-7M9 14v2m3-2v2m3-2v2"/></svg>Malzemelerim</h2>
+          <span class="count" id="food-counter" aria-live="polite" hidden></span>
+        </div>
+        <p class="kitchen-error" id="pick-food" role="alert" hidden>Önce evindeki malzemelerden en az birini seç.</p>
+        <div class="food-search" hidden>
+          <svg class="icon" aria-hidden="true"><use href="#ic-search"/></svg>
+          <input type="search" maxlength="90" id="food-search" placeholder="Malzeme ara, örn. yoğurt" aria-label="Malzeme ara" aria-controls="food-options">
+        </div>
+        <div class="kitchen-options" id="food-options" role="group" aria-label="Evdeki malzemeler">
+          {% for choice in form.malzeme %}<label>{{ choice.tag }}<span>{{ choice.choice_label }}</span></label>{% empty %}<p>Henüz tarif malzemesi yok.</p>{% endfor %}
+        </div>
+        <p id="search-note" role="status" hidden></p>
+        <div class="pantry-links">
+          <button type="button" class="k-text" id="show-foods" aria-controls="food-options" aria-expanded="false" hidden>Tümünü göster ({{ food_count }})</button>
+          <button type="button" class="k-text" id="clear-foods" hidden>Seçimi temizle</button>
+        </div>
+      </section>
+
+      <section class="pantry-panel pantry-tools" aria-labelledby="tool-heading">
+        <div class="pantry-title">
+          <h2 id="tool-heading"><svg class="icon" aria-hidden="true"><use href="#ic-cloche"/></svg>Araç gereçlerim</h2>
+          <button type="button" class="k-text" id="all-tools" aria-controls="tool-options" hidden>Tümünü seç</button>
+        </div>
+        <div class="kitchen-options" id="tool-options" role="group" aria-label="Kullanabildiğim araçlar">
+          {% for choice in form.arac %}<label>{{ choice.tag }}<span>{{ choice.choice_label }}</span></label>{% endfor %}
+        </div>
+        <p class="tools-hint">Boş bırakırsan yalnızca bu araçları gerektirmeyen tarifler çıkar.</p>
+        <div class="limits">
+          <label for="id_ocak">{{ form.ocak.label }}{{ form.ocak }}</label>
+          <label for="id_sure">{{ form.sure.label }}<span>{{ form.sure }}<b>dk</b></span></label>
+        </div>
+      </section>
+    </div>
+    <div class="kitchen-actions">
+      <label for="id_sirala">{{ form.sirala.label }}{{ form.sirala }}</label>
+      <div class="kitchen-submit">
+        <a class="k-reset" href="{{ kitchen_url }}">Sıfırla</a>
+        <button type="submit" class="primary" id="find-recipes">Tarifleri bul <svg class="icon" aria-hidden="true"><use href="#ic-arrow"/></svg></button>
+      </div>
+    </div>
+  </form>
+  {% if searched %}
+    {% include "recommendations/results.html" %}
+  {% elif examples %}
+    <section class="pantry-examples" aria-label="Hazır örnekler">
+      <h2>Bir örnekle dene</h2>
+      <div class="example-grid">
+        {% for example in examples %}
+          <a href="{{ kitchen_url }}?{{ example.query }}#oneriler" class="k-example">
+            <img src="{{ example.cover }}" alt="" width="96" height="100">
+            <div>
+              <h3>{{ example.title }}</h3>
+              <p>{{ example.foods|join:", " }}</p>
+              <small>{% if example.tools %}{{ example.tools|join:", " }} · {% endif %}{% if example.burners %}{{ example.burners }} göz{% else %}Ocak yok{% endif %} · {{ example.minutes }} dk</small>
+            </div>
+            <svg class="icon" aria-hidden="true"><use href="#ic-arrow"/></svg>
+          </a>
+        {% endfor %}
+      </div>
+    </section>
+  {% endif %}
+</div>
+{% endblock %}

@@ -1,0 +1,35 @@
+<div class="discussion">
+  <section id="tuyolar" class="talk-panel" aria-labelledby="tip-heading" data-social-panel>
+    <div class="talk-heading">
+      <span class="talk-illustration">{% include "social/icon.html" with icon="tip" %}</span>
+      <h2 id="tip-heading">Püf noktaları</h2>
+      <span class="count" data-count="tuyolar">{{ tips|length }}</span>
+    </div>
+    <p class="talk-intro">En çok faydalı oyu alan tüyolar önce gösterilir.</p>
+    {% if user.is_authenticated %}
+      {% url 'recipes:social:tip' recipe.pk as tip_action %}
+      {% include "social/composer.html" with action=tip_action name="tuyo" label="Tüyo paylaş" prompt="Bu tarifi kolaylaştıran bir püf noktası veya alternatif malzeme öner…" limit=500 %}
+    {% else %}
+      <a class="guest-action" href="{% url 'accounts:login' %}?next={% url 'recipes:detail' recipe.pk %}%23tuyolar">Tüyo paylaşmak için giriş yap <svg class="icon" aria-hidden="true"><use href="#ic-arrow"/></svg></a>
+    {% endif %}
+    <div class="social-notice" role="status"></div>
+    <div data-social-content>{% include "social/tip_list.html" with entries=tips %}</div>
+  </section>
+
+  <section id="yorumlar" class="talk-panel" aria-labelledby="comment-heading" data-social-panel>
+    <div class="talk-heading">
+      <span class="talk-illustration">{% include "social/icon.html" with icon="comment" %}</span>
+      <h2 id="comment-heading">Yorumlar</h2>
+      <span class="count" data-count="yorumlar">{{ comments|length }}</span>
+    </div>
+    <p class="talk-intro">Deneyimini paylaş veya tarifle ilgili bir soru sor.</p>
+    {% if user.is_authenticated %}
+      {% url 'recipes:social:comment' recipe.pk as comment_action %}
+      {% include "social/composer.html" with action=comment_action name="yorum" label="Yorum yap" prompt="Tarif hakkında ne düşünüyorsun?" limit=1000 %}
+    {% else %}
+      <a class="guest-action" href="{% url 'accounts:login' %}?next={% url 'recipes:detail' recipe.pk %}%23yorumlar">Yorum yapmak için giriş yap <svg class="icon" aria-hidden="true"><use href="#ic-arrow"/></svg></a>
+    {% endif %}
+    <div class="social-notice" role="status"></div>
+    <div data-social-content>{% include "social/comment_list.html" with entries=comments %}</div>
+  </section>
+</div>

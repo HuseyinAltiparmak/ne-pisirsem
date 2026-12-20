@@ -1,0 +1,21 @@
+<form id="portion-form" action="#malzemeler" method="get" data-base="{{ recipe.servings }}" data-url="{% url 'recipes:portions' recipe.pk %}">
+  <div class="portion-row">
+    <label for="portion-count">Kaç kişilik?</label>
+    <div class="portion-control">
+      <button hidden type="button" data-delta="-1" aria-label="Porsiyonu azalt">−</button>
+      <input id="portion-count" name="kisi" type="number" inputmode="numeric" min="1" max="32767" required step="1" value="{{ portion.count }}">
+      <button hidden type="button" data-delta="1" aria-label="Porsiyonu artır">+</button>
+    </div>
+  </div>
+  <div class="portion-row portion-calc">
+    <span>Tahmini toplam</span>
+    <strong id="portion-total" aria-live="polite">{% if portion.total != None %}{{ portion.total|floatformat:"-2" }} ₺{% else %}Maliyet belirtilmedi{% endif %}</strong>
+  </div>
+  <div class="portion-row portion-controls">
+    <span>Orijinal tarif {{ recipe.servings }} kişilik</span>
+    <button type="button" id="portion-reset" hidden>Sıfırla</button>
+    <noscript><button class="thin-btn" type="submit">Hesapla</button></noscript>
+  </div>
+  <p id="portion-info" {% if not portion.has_unscaled %}hidden{% endif %}>“Özgün ölçü” olarak işaretlenen miktarları damak tadına göre ayarla.</p>
+  <p id="portion-error" role="alert" {% if not invalid_count %}hidden{% endif %}>Kişi sayısı geçersiz. Orijinal tarif gösteriliyor.</p>
+</form>

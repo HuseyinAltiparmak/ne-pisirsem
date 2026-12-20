@@ -1,0 +1,56 @@
+<p class="k-stale" hidden role="status">Seçimlerin değişti. Yeni öneriler için “Tarifleri bul” düğmesine bas.</p>
+<section id="oneriler" class="pantry-results" aria-labelledby="match-header">
+  <div class="pantry-title">
+    <h2 id="match-header">Sana uygun tarifler <span class="count">{{ matches|length }} tarif</span></h2>
+    <a class="k-text" href="#mutfak">Seçimi düzenle <svg class="icon" aria-hidden="true"><use href="#ic-up"/></svg></a>
+  </div>
+  <p class="k-selected">
+    {{ selected|join:", " }} · {{ appliances|join:", "|default:"Araç yok" }} ·
+    {% if kitchen.burners == None %}Ocak sınırı yok{% elif kitchen.burners == 0 %}Ocak yok{% else %}{{ kitchen.burners }} göz ocak{% endif %}
+    {% if kitchen.minutes %} · En fazla {{ kitchen.minutes }} dk{% endif %}
+  </p>
+  {% if matches %}
+    <div class="k-tabs" role="group" aria-label="Eksik malzemeye göre süz" hidden>
+      {% for key,label,amount in tabs %}
+        <button type="button" data-gap="{{ key }}" aria-pressed="{% if key == 'all' %}true{% else %}false{% endif %}" {% if not amount %}disabled{% endif %}>{{ label }} <span>{{ amount }}</span></button>
+      {% endfor %}
+    </div>
+    <div class="cards match-grid">
+      {% for result in matches %}
+        {% with recipe=result.recipe %}
+          <a class="card match-card" href="{% url 'recipes:detail' recipe.pk %}" data-missing="{{ result.gap }}">
+            <div class="card-image">
+              <img src="{{ recipe.cover }}" width="480" height="340" alt="" {% if forloop.counter > 4 %}loading="lazy"{% endif %}>
+              <span class="match-flag {% if not result.gap %}complete{% endif %}">
+                {% if result.gap %}{{ result.gap }} eksik{% else %}<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12 5 5L20 6"/></svg>Tam uyan{% endif %}
+              </span>
+              <span class="duration"><svg class="icon" aria-hidden="true"><use href="#ic-time"/></svg>{{ recipe.total_minutes }} dk</span>
+            </div>
+            <div class="card-body">
+              <h3>{{ recipe.title }}</h3>
+              <div class="k-score"><strong>%{{ result.score }} uyum</strong><span>{{ result.present }}/{{ result.total }} malzeme</span></div>
+              <div class="k-meter" aria-hidden="true"><span style="width:{{ result.score }}%"></span></div>
+              {% if result.gap %}
+                <p class="gap-title">Eksik malzemeler</p>
+                <ul>{% for line in result.missing %}<li><strong>{{ line.ingredient.name }}</strong> · {{ line.amount }}</li>{% endfor %}</ul>
+              {% else %}<p class="match-ready">Tüm zorunlu malzemeler elinde.</p>{% endif %}
+              <div class="match-info">
+                <span>{% if recipe.burners_required %}{{ recipe.burners_required }} göz ocak{% else %}Ocaksız{% endif %}{% for tool in result.tools %} · {{ tool.name }}{% endfor %}</span>
+                {% if recipe.cost_per_serving != None %}<span>~{{ recipe.cost_per_serving|floatformat:"-2" }} ₺ / porsiyon</span>{% endif %}
+              </div>
+            </div>
+          </a>
+        {% endwith %}
+      {% endfor %}
+    </div>
+    <p class="k-footnote">Uyum yüzdesi malzeme çeşidine göre hesaplanır. Miktarları tarifte kontrol et. İsteğe bağlı malzemeler eksik sayılmaz.</p>
+  {% else %}
+    <div class="k-empty">
+      <svg class="icon" aria-hidden="true"><use href="#ic-cloche"/></svg>
+      <h3>Bu seçimlerle eşleşen tarif yok.</h3>
+      <p>En az bir zorunlu malzeme eşleşmeli, en fazla iki malzeme eksik olmalı.</p>
+      <p>{% if not appliances %}Araç seçmedin. Varsa tava, tencere veya kullanabileceğin diğer araçları ekle.{% elif kitchen.minutes %}Süre sınırını artırmayı veya başka malzemeler eklemeyi dene.{% else %}Evindeki başka malzemeleri ekleyebilir ya da araç ve ocak seçimini kontrol edebilirsin.{% endif %}</p>
+      <a href="#mutfak" class="thin-btn">Seçimi düzenle</a>
+    </div>
+  {% endif %}
+</section>

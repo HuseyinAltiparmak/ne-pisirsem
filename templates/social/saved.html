@@ -1,0 +1,24 @@
+<section class="saved-list" aria-label="Favori tariflerim">
+  {% if recipes %}
+    <div class="cards">
+      {% for recipe in recipes %}
+        <div class="my-card">
+          {% include "recipes/card.html" %}
+          <form class="unsave" method="post" action="{% url 'recipes:social:favorite' recipe.pk %}">
+            {% csrf_token %}
+            <input type="hidden" name="source" value="profile">
+            <input type="hidden" name="state" value="remove">
+            <button type="submit">{% include "social/icon.html" with icon="heart" %}Favorilerden çıkar</button>
+          </form>
+        </div>
+      {% endfor %}
+    </div>
+  {% else %}
+    <div class="nothing-yet">
+      {% include "social/icon.html" with icon="heart" %}
+      <h3>Henüz favori tarifin yok.</h3>
+      <p>Tarif sayfasındaki kalbe basarak sevdiklerini burada toplayabilirsin.</p>
+      <a class="primary" href="{% url 'recipes:home' %}#tarifler">Tarifleri keşfet <svg class="icon" aria-hidden="true"><use href="#ic-arrow"/></svg></a>
+    </div>
+  {% endif %}
+</section>

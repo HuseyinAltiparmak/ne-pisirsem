@@ -1,0 +1,29 @@
+{% for entry in entries %}
+  <article class="talk-entry{% if forloop.first and entry.helpful_count %} leading-tip{% endif %}" id="tuyo-{{ entry.pk }}">
+    {% if forloop.first and entry.helpful_count %}
+      {% include "social/byline.html" with featured=True %}
+    {% else %}
+      {% include "social/byline.html" %}
+    {% endif %}
+    <p class="talk-text">{{ entry.text }}</p>
+    <div class="entry-actions">
+      {% if entry.user_id == user.pk %}
+        <span class="own-vote-count">{% include "social/icon.html" with icon="vote" %}{{ entry.helpful_count }} faydalı oyu</span>
+        {% url 'recipes:social:delete_tip' recipe.pk entry.pk as delete_action %}
+        {% include "social/delete.html" with action=delete_action question="Tüyonu ve aldığı oyları silmek istiyor musun?" %}
+      {% elif user.is_authenticated %}
+        <form method="post" action="{% url 'recipes:social:vote' recipe.pk entry.pk %}" data-social-form>
+          {% csrf_token %}
+          <input type="hidden" name="state" value="{% if entry.voted %}remove{% else %}add{% endif %}">
+          <button type="submit" class="vote" aria-pressed="{{ entry.voted|yesno:'true,false' }}" title="{% if entry.voted %}Oyunu geri al{% else %}Faydalı buldum{% endif %}">
+            {% include "social/icon.html" with icon="vote" %}{% if entry.voted %}Faydalı buldun{% else %}Faydalı{% endif %} <strong>{{ entry.helpful_count }}</strong>
+          </button>
+        </form>
+      {% else %}
+        <a class="vote" href="{% url 'accounts:login' %}?next={% url 'recipes:detail' recipe.pk %}%23tuyo-{{ entry.pk }}" title="Oy vermek için giriş yap">{% include "social/icon.html" with icon="vote" %}Faydalı <strong>{{ entry.helpful_count }}</strong></a>
+      {% endif %}
+    </div>
+  </article>
+{% empty %}
+  <p class="talk-empty">Bu tarif için henüz tüyo paylaşılmadı.</p>
+{% endfor %}

@@ -1,0 +1,9 @@
+<div class="input-line step-line">
+  <label class="step-number" for="{{ row.description.id_for_label }}">{{ forloop.counter }}</label>
+  <div class="editor-field">{{ row.description }}{{ row.description.errors }}{{ row.non_field_errors }}</div>
+  <div class="move-actions">
+    <button type="button" data-up aria-label="Yukarı taşı" title="Yukarı taşı"><svg class="icon"><use href="#ic-up"/></svg></button>
+    <button type="button" data-down aria-label="Aşağı taşı" title="Aşağı taşı"><svg class="icon"><use href="#ic-down"/></svg></button>
+    <button type="button" data-remove aria-label="Adımı kaldır" title="Adımı kaldır"><svg class="icon"><use href="#ic-cross"/></svg></button>
+  </div>
+</div>

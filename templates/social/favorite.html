@@ -1,0 +1,13 @@
+{% if user.is_authenticated %}
+  <form method="post" action="{% url 'recipes:social:favorite' recipe.pk %}" data-social-form>
+    {% csrf_token %}
+    <input type="hidden" name="state" value="{% if is_favorite %}remove{% else %}add{% endif %}">
+    <button type="submit" class="thin-btn save-recipe" aria-pressed="{{ is_favorite|yesno:'true,false' }}" {% if is_favorite %}title="Favorilerden çıkar" aria-label="Favorilerden çıkar"{% endif %}>
+      {% include "social/icon.html" with icon="heart" %}{% if is_favorite %}Favorilerimde{% else %}Favoriye ekle{% endif %}
+    </button>
+  </form>
+{% else %}
+  <a class="thin-btn save-recipe" href="{% url 'accounts:login' %}?next={% url 'recipes:detail' recipe.pk %}%23favori">
+    {% include "social/icon.html" with icon="heart" %}Favoriye ekle
+  </a>
+{% endif %}

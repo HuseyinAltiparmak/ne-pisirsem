@@ -1,0 +1,17 @@
+{% extends "recipes/base.html" %}
+{% block title %}Tarifi sil · Ne Pişirsem?{% endblock %}
+{% block content %}
+<section class="delete-recipe edit-panel">
+  <h1>Tarifi silmek istiyor musun?</h1>
+  <div class="delete-summary">
+    <img src="{{ recipe.cover }}" alt="" width="94" height="78">
+    <div><h3>{{ recipe.title }}</h3><span>{{ recipe.category }} · {{ recipe.total_minutes }} dk</span></div>
+  </div>
+  <p>Tarif, fotoğrafı ve bu tarife ait yorumlar, tüyolar ve favori kayıtları kalıcı olarak silinecek. Bu işlemi geri alamazsın.</p>
+  <form class="editor-actions" method="post">
+    {% csrf_token %}
+    <a href="{% url 'recipes:detail' recipe.pk %}">Vazgeç</a>
+    <button class="primary" type="submit" name="confirm" value="yes">Evet, sil</button>
+  </form>
+</section>
+{% endblock %}

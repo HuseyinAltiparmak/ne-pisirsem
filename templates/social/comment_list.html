@@ -1,0 +1,14 @@
+{% for entry in entries %}
+  <article class="talk-entry" id="yorum-{{ entry.pk }}">
+    {% include "social/byline.html" %}
+    <p class="talk-text">{{ entry.text }}</p>
+    {% if entry.user_id == user.pk %}
+      <div class="entry-actions">
+        {% url 'recipes:social:delete_comment' recipe.pk entry.pk as delete_action %}
+        {% include "social/delete.html" with action=delete_action question="Yorumunu silmek istiyor musun?" %}
+      </div>
+    {% endif %}
+  </article>
+{% empty %}
+  <p class="talk-empty">Bu tarife henüz yorum yapılmadı.</p>
+{% endfor %}

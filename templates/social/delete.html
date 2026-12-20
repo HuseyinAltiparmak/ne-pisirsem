@@ -1,0 +1,10 @@
+<details class="remove-post">
+  <summary>Sil</summary>
+  <form action="{{ action }}" method="post" data-social-form>
+    {% csrf_token %}
+    <p>{{ question }}</p>
+    <input type="hidden" name="confirm" value="yes">
+    <button type="button" class="cancel-removal" hidden>Vazgeç</button>
+    <button type="submit">Evet, sil</button>
+  </form>
+</details>

@@ -1,0 +1,8 @@
+<form method="post" action="{{ action }}" class="composer" data-social-form>
+  {% csrf_token %}
+  <textarea name="text" id="{{ name }}-metni" aria-label="{{ label }}" rows="3" maxlength="{{ limit }}" placeholder="{{ prompt }}" required></textarea>
+  <div>
+    <span><output for="{{ name }}-metni" aria-live="off">0</output> / {{ limit }}</span>
+    <button class="primary" type="submit">{{ label }} <svg class="icon" aria-hidden="true"><use href="#ic-arrow"/></svg></button>
+  </div>
+</form>

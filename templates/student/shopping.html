@@ -1,0 +1,26 @@
+{% if summary.rows %}
+<details class="shopping">
+  <summary>
+    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10h18l-2 10H5L3 10Zm4 0 4-7m6 7-4-7M9 14v2m3-2v2m3-2v2"/></svg>
+    Alışveriş listesi <span class="shop-count" aria-live="polite"></span>
+    <svg class="icon"><use href="#ic-down"/></svg>
+  </summary>
+  <div class="shop-box">
+    <div class="shop-hint">Elinde olanları işaretle. İki tarifteki ortak malzemeler birlikte gösterilir.</div>
+    <label class="shop-optional" hidden><input type="checkbox" autocomplete="off">İsteğe bağlı malzemeleri de ekle</label>
+    {% for row in summary.rows %}
+    <label class="shop-row" {% if row.optional %}data-optional{% endif %}>
+      <input type="checkbox" autocomplete="off">
+      <span class="shop-label">{{ row.name }}{% if row.optional %} <small>(İsteğe bağlı)</small>{% endif %}</span>
+      <b>{{ row.amount }}</b>
+    </label>
+    {% endfor %}
+    <div class="shop-actions" hidden>
+      <button type="button" class="shop-clear">Sıfırla</button>
+      <button type="button" class="thin-btn shop-copy">Kalanları kopyala</button>
+    </div>
+    <div class="shop-status" role="status"></div>
+    <textarea readonly hidden aria-label="Kalan alışveriş listesi"></textarea>
+  </div>
+</details>
+{% endif %}

@@ -1,0 +1,11 @@
+<div class="byline">
+  <span class="talk-avatar" aria-hidden="true">{{ entry.user.username|slice:":1"|upper }}</span>
+  <div>
+    <div class="writer">
+      <strong>@{{ entry.user.username }}</strong>
+      {% if entry.user_id == recipe.author_id %}<span>Tarif sahibi</span>{% endif %}
+      {% if featured %}<span class="best-tip">Öne çıkan tüyo</span>{% endif %}
+    </div>
+    <time datetime="{{ entry.created_at|date:'c' }}">{{ entry.created_at|date:"j F Y · H:i" }}</time>
+  </div>
+</div>
